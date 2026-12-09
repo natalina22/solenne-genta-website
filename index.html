@@ -6,7 +6,7 @@
     <title>Solenne Genta Indonesia Foundation — Gerakan Seribu Cinta</title>
     <meta name="description" content="Website Resmi Yayasan Solenne Genta Indonesia (Living by Grace Community) — Education, Wellness, Legal Provider. Rekam jejak tanggap bencana, UN SDGs 3, 4 & 16, galeri dokumentasi, kolaborasi CSR, dan SK Pengesahan resmi.">
 
-    <!-- Google Fonts: Georgia/Merriweathertype formal + Plus Jakarta Sans bersih -->
+    <!-- Google Fonts: Merriweather formal + Plus Jakarta Sans bersih -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -112,7 +112,7 @@
                 <!-- Logo Ujung Kiri Atas -->
                 <a href="#beranda" data-logo-slot="header" class="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0 group py-1">
                     <span class="inline-flex items-center justify-center px-2 py-1 rounded-lg bg-white border border-bottle-100 shrink-0">
-                        <img src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia Foundation" class="w-10 h-10 sm:w-11 sm:h-11 object-contain shrink-0">
+                        <img data-media-base="gambar/logo-ujung-kiri-atas" src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia Foundation" class="w-10 h-10 sm:w-11 sm:h-11 object-contain shrink-0">
                     </span>
                     <div class="hidden xl:block leading-tight shrink-0">
                         <span class="block font-serif font-bold text-xs text-bottle-900 whitespace-nowrap">
@@ -175,6 +175,7 @@
             <div class="flex justify-center mb-8">
                 <div class="bg-white rounded-2xl p-3 sm:p-5 shadow-editorial border border-bottle-100 w-full max-w-4xl" data-logo-slot="hero">
                     <img
+                        data-media-base="gambar/logo-slide-1"
                         src="gambar/logo-slide-1.png"
                         alt="Logo Gerakan Seribu Cinta - Solenne Genta Indonesia Foundation"
                         class="w-full aspect-[19/6] object-contain mx-auto rounded-lg"
@@ -634,27 +635,23 @@
         </div>
     </section>
 
-    <!-- ==================== 6. GALERI FOTO (foto-1 s.d. foto-73) & VIDEO (video-1 s.d. video-7) ==================== -->
+    <!-- ==================== 6. GALERI FOTO & VIDEO DOKUMENTASI ==================== -->
     <section id="galeri-dokumentasi" class="relative z-10 py-20 lg:py-24 bg-bottle-50 border-t border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center mb-10 reveal-item">
                 <span class="inline-block px-4 py-1.5 rounded-full bg-white text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
-                    Dokumentasi Lapangan • Folder gambar/
+                    Dokumentasi Lapangan
                 </span>
                 <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Galeri Foto &amp; Video Dokumentasi
                 </h2>
                 <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
-                    Memuat <strong>73 foto</strong> (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">gambar/foto-1.jpg</code> s.d. <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">gambar/foto-73.jpg</code>) dan <strong>7 video</strong> (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">video-1.mp4</code> s.d. <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">video-7.mp4</code>).
+                    Dokumentasi kegiatan lapangan, pendidikan tambahan, layanan kesehatan, dan tanggap bencana.
                 </p>
                 <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Kontrol Buka/Tutup Galeri -->
-            <div class="max-w-4xl mx-auto mb-8 bg-white border border-bottle-100 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 reveal-item">
-                <div class="text-xs sm:text-sm text-bottle-950/80 text-center sm:text-left">
-                    <strong class="text-bottle-900">Struktur Folder:</strong> Letakkan <code class="font-mono">foto-1</code> s.d. <code class="font-mono">foto-73</code>, <code class="font-mono">logo-ujung-kiri-atas</code>, dan <code class="font-mono">logo-slide-1</code> di dalam folder <strong class="text-bottle-900">gambar</strong> di repositori GitHub.
-                </div>
+            <div class="max-w-4xl mx-auto mb-8 flex justify-end reveal-item">
                 <button id="toggle-gallery-btn" type="button" onclick="toggleGalleryVisibility()" class="px-5 py-2.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-xs sm:text-sm font-semibold shrink-0 transition-colors">
                     Sembunyikan Galeri
                 </button>
@@ -664,7 +661,7 @@
                 <!-- Bagian 7 Video -->
                 <div>
                     <div class="flex items-center justify-between border-b border-bottle-100 pb-3 mb-6">
-                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Video (video-1 s.d. video-7)</h3>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Video</h3>
                         <span class="text-xs font-semibold text-bottle-700">7 Video</span>
                     </div>
                     <div id="video-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
@@ -673,16 +670,16 @@
                 <!-- Bagian 73 Foto -->
                 <div>
                     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-bottle-100 pb-3 mb-6">
-                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Foto (foto-1 s.d. foto-73)</h3>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Foto</h3>
                         <div class="flex items-center gap-2">
                             <button type="button" onclick="setPhotoPage(1, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-bottle-700 text-white">
-                                Foto 1 – 25
+                                Halaman 1 (1–25)
                             </button>
                             <button type="button" onclick="setPhotoPage(2, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-50">
-                                Foto 26 – 50
+                                Halaman 2 (26–50)
                             </button>
                             <button type="button" onclick="setPhotoPage(3, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-50">
-                                Foto 51 – 73
+                                Halaman 3 (51–73)
                             </button>
                         </div>
                     </div>
@@ -702,10 +699,7 @@
                 <img id="lightbox-img" src="" alt="" class="max-h-[65vh] w-auto object-contain rounded-lg">
             </div>
             <div class="p-5 flex items-center justify-between gap-4">
-                <div>
-                    <h3 id="lightbox-title" class="font-serif text-base sm:text-lg font-bold text-bottle-900"></h3>
-                    <p id="lightbox-path" class="text-xs text-bottle-700 font-mono mt-0.5"></p>
-                </div>
+                <h3 id="lightbox-title" class="font-serif text-base sm:text-lg font-bold text-bottle-900"></h3>
                 <button type="button" onclick="closeLightbox()" class="px-4 py-2 rounded-full bg-bottle-700 text-white text-xs font-semibold">
                     Tutup
                 </button>
@@ -1000,7 +994,7 @@
             </div>
 
             <div class="grid lg:grid-cols-12 gap-8 items-stretch reveal-item">
-                <!-- Legalitas Resmi (Tanpa Daftar Yayasan & Kekayaan Awal, Label SK Pengesahan) -->
+                <!-- Legalitas Resmi -->
                 <div class="lg:col-span-6 bg-bottle-50 border border-bottle-100 rounded-2xl p-8 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center gap-3.5 mb-6">
@@ -1115,7 +1109,7 @@
             <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-bottle-800">
                 <div class="lg:col-span-5 space-y-4">
                     <div class="inline-flex items-center gap-3 bg-white text-bottle-900 px-3.5 py-2 rounded-xl" data-logo-slot="footer">
-                        <img src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia" class="w-9 h-9 object-contain shrink-0">
+                        <img data-media-base="gambar/logo-ujung-kiri-atas" src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia" class="w-9 h-9 object-contain shrink-0">
                         <div>
                             <span class="font-serif text-sm font-bold text-bottle-900 block leading-tight">Solenne Genta Indonesia</span>
                             <span class="text-[10px] font-bold uppercase tracking-wider text-bottle-700">Gerakan Seribu Cinta • Living by Grace</span>
@@ -1171,7 +1165,45 @@
 
     <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
     <script>
-        // 1. Navigasi Mobile
+        const IMAGE_EXTS = ['png', 'jpg', 'jpeg', 'webp'];
+        const VIDEO_EXTS = ['mp4', 'mov', 'webm'];
+
+        function attachAutoImageExt(imgEl, basePath) {
+            let idx = 0;
+            imgEl.dataset.extIdx = '0';
+            imgEl.src = `${basePath}.${IMAGE_EXTS[0]}`;
+            imgEl.onerror = function () {
+                idx += 1;
+                if (idx < IMAGE_EXTS.length) {
+                    imgEl.dataset.extIdx = String(idx);
+                    imgEl.src = `${basePath}.${IMAGE_EXTS[idx]}`;
+                } else {
+                    imgEl.onerror = null;
+                    imgEl.classList.add('opacity-0');
+                }
+            };
+        }
+
+        function attachAutoVideoExt(videoEl, basePath) {
+            let idx = 0;
+            function tryExt() {
+                if (idx >= VIDEO_EXTS.length) return;
+                const ext = VIDEO_EXTS[idx];
+                idx += 1;
+                videoEl.src = `${basePath}.${ext}`;
+                videoEl.load();
+            }
+            videoEl.addEventListener('error', tryExt);
+            tryExt();
+        }
+
+        function initStaticImages() {
+            document.querySelectorAll('img[data-media-base]').forEach(img => {
+                attachAutoImageExt(img, img.getAttribute('data-media-base').toLowerCase());
+            });
+        }
+        window.addEventListener('DOMContentLoaded', initStaticImages);
+
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const iconOpen = document.getElementById('icon-open');
@@ -1194,7 +1226,6 @@
             link.addEventListener('click', closeMobileMenu);
         });
 
-        // Sorotan aktif kapsul navigasi desktop
         const navPills = document.querySelectorAll('.nav-pill');
         const navTargets = Array.from(navPills)
             .map(pill => document.querySelector(pill.getAttribute('href')))
@@ -1217,7 +1248,6 @@
         window.addEventListener('scroll', updateActiveNavPill, { passive: true });
         window.addEventListener('load', updateActiveNavPill);
 
-        // 2. Animasi Angka Statistik Hero
         function animateCounters() {
             const counters = document.querySelectorAll('.stat-counter');
             counters.forEach(counter => {
@@ -1237,7 +1267,6 @@
         }
         window.addEventListener('load', animateCounters);
 
-        // 3. Scroll Reveal
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -1249,7 +1278,6 @@
 
         document.querySelectorAll('.reveal-item').forEach(el => revealObserver.observe(el));
 
-        // 4. Modal Detail 3 Pilar
         const pillarData = {
             pendidikan: {
                 badge: 'Pilar Pendidikan • SDG 4',
@@ -1323,7 +1351,6 @@
             if (e.target.id === 'pillar-modal') closePillarModal();
         });
 
-        // 5. Tab Interaktif UN SDGs (3, 4 & 16)
         function selectSdg(key) {
             const keys = ['sdg3', 'sdg4', 'sdg16'];
             keys.forEach(k => {
@@ -1348,7 +1375,6 @@
             });
         }
 
-        // 6. Galeri 7 Video (video-1 s.d. video-7) & 73 Foto (gambar/foto-1.jpg s.d. gambar/foto-73.jpg)
         const TOTAL_VIDEOS = 7;
         const TOTAL_PHOTOS = 73;
         const PHOTOS_PER_PAGE = 25;
@@ -1357,19 +1383,13 @@
             const videoGrid = document.getElementById('video-grid');
             let html = '';
             for (let i = 1; i <= TOTAL_VIDEOS; i++) {
-                const fileName = `video-${i}.mp4`;
                 html += `
                     <article class="gallery-card bg-white rounded-xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
                         <div class="bg-bottle-950">
-                            <video controls preload="metadata" class="w-full h-44 object-cover block">
-                                <source src="${fileName}" type="video/mp4">
-                            </video>
+                            <video id="vid-el-${i}" controls preload="metadata" class="w-full h-44 object-cover block"></video>
                         </div>
                         <div class="p-4 flex items-center justify-between gap-2">
-                            <div>
-                                <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
-                                <p class="text-xs font-mono text-bottle-700">${fileName}</p>
-                            </div>
+                            <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
                             <span class="px-2.5 py-1 rounded-full bg-bottle-50 border border-bottle-100 text-[11px] font-semibold text-bottle-800">
                                 video-${i}
                             </span>
@@ -1378,6 +1398,11 @@
                 `;
             }
             videoGrid.innerHTML = html;
+
+            for (let i = 1; i <= TOTAL_VIDEOS; i++) {
+                const vEl = document.getElementById(`vid-el-${i}`);
+                if (vEl) attachAutoVideoExt(vEl, `video-${i}`);
+            }
         }
 
         function renderPhotos(page = 1) {
@@ -1387,20 +1412,24 @@
             let html = '';
 
             for (let i = start; i <= end; i++) {
-                const filePath = `gambar/foto-${i}.jpg`;
                 html += `
                     <article onclick="openPhotoLightbox(${i})" class="gallery-card bg-white rounded-xl overflow-hidden border border-bottle-100 shadow-card cursor-pointer group">
                         <div class="aspect-[4/3] bg-bottle-50 overflow-hidden">
-                            <img src="${filePath}" alt="Foto ${i} Dokumentasi Solenne Genta Indonesia" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200">
+                            <img id="photo-img-${i}" alt="Foto ${i} Dokumentasi Solenne Genta Indonesia" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200">
                         </div>
                         <div class="px-3 py-2.5 flex items-center justify-between gap-1 border-t border-bottle-100">
-                            <span class="text-xs font-bold text-bottle-900">foto-${i}</span>
-                            <span class="text-[11px] font-mono text-bottle-700 truncate">${filePath}</span>
+                            <span class="text-xs font-bold text-bottle-900">Foto ${i}</span>
+                            <span class="text-[11px] font-semibold text-bottle-700">Lihat</span>
                         </div>
                     </article>
                 `;
             }
             photoGrid.innerHTML = html;
+
+            for (let i = start; i <= end; i++) {
+                const pImg = document.getElementById(`photo-img-${i}`);
+                if (pImg) attachAutoImageExt(pImg, `gambar/foto-${i}`);
+            }
         }
 
         function setPhotoPage(page, btn) {
@@ -1432,13 +1461,12 @@
         }
 
         function openPhotoLightbox(index) {
-            const filePath = `gambar/foto-${index}.jpg`;
             const lightbox = document.getElementById('gallery-lightbox');
             const img = document.getElementById('lightbox-img');
-            img.src = filePath;
+            img.classList.remove('opacity-0');
             img.alt = `Foto ${index} Dokumentasi Solenne Genta Indonesia`;
+            attachAutoImageExt(img, `gambar/foto-${index}`);
             document.getElementById('lightbox-title').textContent = `Dokumentasi Foto ${index}`;
-            document.getElementById('lightbox-path').textContent = filePath;
             lightbox.classList.remove('hidden');
             lightbox.classList.add('flex');
         }
@@ -1456,7 +1484,6 @@
         renderVideos();
         renderPhotos(1);
 
-        // 7. Filter Rekam Jejak & Roadmap
         function filterTimeline(phase, btn) {
             document.querySelectorAll('.timeline-btn').forEach(b => {
                 b.className = 'timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100';
@@ -1468,7 +1495,6 @@
             });
         }
 
-        // 8. Simulator Kolaborasi CSR & Salin Ringkasan
         const csrForm = document.getElementById('csr-form');
         const companyInput = document.getElementById('companyName');
         const picInput = document.getElementById('picName');
