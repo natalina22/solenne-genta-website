@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solenne Genta Indonesia Foundation — Living by Grace</title>
-    <meta name="description" content="Website Resmi Yayasan Solenne Genta Indonesia (Living by Grace Community) — Education, Wellness, Legal Provider. Rekam jejak tanggap bencana, UN SDGs 3, 4 & 16, galeri dokumentasi, kolaborasi CSR, dan legalitas resmi Kemenkumham RI.">
+    <title>Solenne Genta Indonesia Foundation — Gerakan Seribu Cinta</title>
+    <meta name="description" content="Website Resmi Yayasan Solenne Genta Indonesia (Living by Grace Community) — Education, Wellness, Legal Provider. Rekam jejak tanggap bencana, UN SDGs 3, 4 & 16, galeri dokumentasi, kolaborasi CSR, dan SK Pengesahan resmi.">
 
-    <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
+    <!-- Google Fonts: Georgia/Merriweathertype formal + Plus Jakarta Sans bersih -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,227 +18,133 @@
             theme: {
                 extend: {
                     colors: {
-                        ivory: '#FAF8F5',
-                        sand: '#F2ECE1',
+                        bottle: {
+                            950: '#071E16',
+                            900: '#0C2E22',
+                            800: '#123F2F',
+                            700: '#18523E',
+                            600: '#1F664E',
+                            100: '#DCF0E8',
+                            50:  '#F2F8F5',
+                        },
+                        ivory: '#FFFFFF',
+                        sand: '#F5F9F7',
                         midnight: {
-                            950: '#071925',
-                            900: '#0D2B3E',
-                            800: '#153E57',
-                            700: '#1F5677',
+                            950: '#071E16',
+                            900: '#0C2E22',
+                            800: '#123F2F',
+                            700: '#18523E',
                         },
                         ocean: {
-                            700: '#0D5E89',
-                            600: '#0F6D9E',
-                            500: '#1782B8',
-                            100: '#E0F2FE',
-                            50:  '#F0F9FF',
+                            700: '#123F2F',
+                            600: '#18523E',
+                            500: '#1F664E',
+                            100: '#DCF0E8',
+                            50:  '#F2F8F5',
                         },
                         coral: {
-                            600: '#D14528',
-                            500: '#E85D3F',
-                            400: '#F17A60',
-                            100: '#FDECE8',
-                            50:  '#FFF6F4',
+                            600: '#123F2F',
+                            500: '#18523E',
+                            400: '#2A7A5E',
+                            100: '#DCF0E8',
+                            50:  '#F2F8F5',
                         },
                         amber: {
-                            600: '#D97706',
-                            500: '#F59E0B',
-                            400: '#FBBF24',
-                            100: '#FEF3C7',
-                            50:  '#FFFBEB',
+                            600: '#18523E',
+                            500: '#1F664E',
+                            400: '#7BC4A8',
+                            100: '#DCF0E8',
+                            50:  '#F2F8F5',
                         },
                         emerald: {
-                            700: '#047857',
-                            600: '#059669',
-                            500: '#10B981',
-                            100: '#D1FAE5',
-                            50:  '#ECFDF5',
+                            700: '#123F2F',
+                            600: '#18523E',
+                            500: '#1F664E',
+                            100: '#DCF0E8',
+                            50:  '#F2F8F5',
                         },
-                        sdg3: '#4C9F38',
-                        sdg4: '#C5192D',
-                        sdg16: '#00689D',
+                        sdg3: '#18523E',
+                        sdg4: '#123F2F',
+                        sdg16: '#0C2E22',
                     },
                     fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        serif: ['"Fraunces"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        serif: ['"Merriweather"', 'Georgia', 'serif'],
                     },
                     boxShadow: {
-                        'editorial': '0 20px 50px -15px rgba(13, 43, 62, 0.11)',
-                        'card': '0 8px 30px -6px rgba(13, 43, 62, 0.06)',
-                        'glow-coral': '0 20px 45px -10px rgba(232, 93, 63, 0.25)',
-                        'glow-emerald': '0 20px 45px -10px rgba(16, 185, 129, 0.25)',
-                        'glow-ocean': '0 20px 45px -10px rgba(15, 109, 158, 0.25)',
+                        'editorial': '0 12px 32px -12px rgba(12, 46, 34, 0.12)',
+                        'card': '0 6px 20px -6px rgba(12, 46, 34, 0.08)',
+                        'glow-coral': '0 12px 28px -10px rgba(12, 46, 34, 0.16)',
+                        'glow-emerald': '0 12px 28px -10px rgba(12, 46, 34, 0.16)',
+                        'glow-ocean': '0 12px 28px -10px rgba(12, 46, 34, 0.16)',
                     }
                 }
             }
         }
     </script>
 
-    <!-- Custom CSS untuk Animasi 3D, SVG, Scroll Reveal & Galeri -->
+    <!-- CSS Formal & Bersih Hijau Botol - Putih -->
     <style>
-        @keyframes floatSlow {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-7px); }
-        }
-        @keyframes pulseRing {
-            0% { transform: scale(0.95); opacity: 0.72; }
-            50% { transform: scale(1.09); opacity: 0.22; }
-            100% { transform: scale(0.95); opacity: 0.72; }
-        }
-        @keyframes drawStroke {
-            0% { stroke-dashoffset: 130; }
-            100% { stroke-dashoffset: 0; }
-        }
-        @keyframes gradientShift {
-            0%, 100% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-        }
-
-        .animate-float-slow {
-            animation: floatSlow 4.6s ease-in-out infinite;
-        }
-        .animate-float-delayed {
-            animation: floatSlow 5.3s ease-in-out 1.1s infinite;
-        }
-        .animate-pulse-ring {
-            animation: pulseRing 3.6s ease-in-out infinite;
-        }
-        .svg-animated-path {
-            stroke-dasharray: 130;
-            stroke-dashoffset: 0;
-            transition: stroke-dashoffset 0.8s ease;
-        }
-        .pillar-card:hover .svg-animated-path {
-            animation: drawStroke 1.1s ease forwards;
-        }
-
-        /* 3D Perspective Tilt */
-        .pillar-stage {
-            perspective: 1200px;
-        }
-        .pillar-card {
-            transform-style: preserve-3d;
-            transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-            will-change: transform;
-        }
-        .pillar-card-inner {
-            transform: translateZ(22px);
-        }
-
-        /* Animated Glowing Border pada 3 Pilar */
-        .glow-border-coral::before,
-        .glow-border-emerald::before,
-        .glow-border-ocean::before {
-            content: "";
-            position: absolute;
-            inset: -2px;
-            border-radius: 1.85rem;
-            z-index: -1;
-            opacity: 0;
-            transition: opacity 0.35s ease;
-            background-size: 220% 220%;
-            animation: gradientShift 4s ease infinite;
-        }
-        .glow-border-coral::before {
-            background-image: linear-gradient(135deg, #E85D3F, #F59E0B, #C5192D);
-        }
-        .glow-border-emerald::before {
-            background-image: linear-gradient(135deg, #10B981, #4C9F38, #0F6D9E);
-        }
-        .glow-border-ocean::before {
-            background-image: linear-gradient(135deg, #0F6D9E, #00689D, #F59E0B);
-        }
-        .pillar-card:hover.glow-border-coral::before,
-        .pillar-card:hover.glow-border-emerald::before,
-        .pillar-card:hover.glow-border-ocean::before {
-            opacity: 1;
-        }
-
-        /* Scroll Reveal */
         .reveal-item {
             opacity: 0;
-            transform: translateY(26px);
-            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: translateY(16px);
+            transition: opacity 0.45s ease, transform 0.45s ease;
         }
         .reveal-item.is-visible {
             opacity: 1;
             transform: translateY(0);
         }
-
-        /* Gallery Card Hover */
         .gallery-card {
-            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
         }
         .gallery-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 18px 38px -12px rgba(13, 43, 62, 0.14);
-        }
-
-        /* Latar Belakang Kertas Editorial Proposal yang Tipis & Hangat */
-        .proposal-paper-bg {
-            background-color: #FAF8F4;
-            background-image:
-                radial-gradient(circle at 12% 16%, rgba(15, 109, 158, 0.055) 0%, transparent 42%),
-                radial-gradient(circle at 88% 24%, rgba(232, 93, 63, 0.05) 0%, transparent 40%),
-                radial-gradient(circle at 52% 84%, rgba(245, 158, 11, 0.055) 0%, transparent 46%),
-                linear-gradient(180deg, rgba(255, 253, 249, 0.85) 0%, rgba(244, 238, 228, 0.55) 100%);
-        }
-        .proposal-subtle-motif {
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M18 164 C52 122, 108 124, 146 78' stroke='%230F6D9E' stroke-opacity='0.055' stroke-width='1.5'/%3E%3Cpath d='M48 192 C92 162, 138 156, 198 106' stroke='%23E85D3F' stroke-opacity='0.045' stroke-width='1.2'/%3E%3Ccircle cx='146' cy='78' r='3.5' fill='%230F6D9E' fill-opacity='0.05'/%3E%3Ccircle cx='66' cy='54' r='24' stroke='%230F6D9E' stroke-opacity='0.035' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
-            background-size: 220px 220px;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 26px -10px rgba(12, 46, 34, 0.14);
         }
     </style>
 </head>
-<body class="proposal-paper-bg text-slate-800 font-sans antialiased selection:bg-ocean-600 selection:text-white overflow-x-hidden relative">
-    <!-- Lapisan Motif Dekoratif Proposal Tipis di Latar Belakang -->
-    <div aria-hidden="true" class="proposal-subtle-motif fixed inset-0 pointer-events-none z-0"></div>
+<body class="bg-white text-bottle-950 font-sans antialiased selection:bg-bottle-700 selection:text-white overflow-x-hidden">
 
     <!-- ==================== 1. HEADER NAVIGASI STICKY ==================== -->
-    <header id="navbar" class="sticky top-0 z-50 bg-ivory/90 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-bottle-100">
         <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between gap-2 sm:gap-4 h-16 sm:h-20">
-                <!-- Logo Brand LIVING BY GRACE di Kiri (Satu baris rapi) -->
+                <!-- Logo Ujung Kiri Atas -->
                 <a href="#beranda" data-logo-slot="header" class="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0 group py-1">
-                    <span class="inline-flex items-center justify-center px-2.5 py-1 rounded-xl bg-white border border-slate-200/90 shadow-2xs group-hover:border-ocean-600/40 transition-colors shrink-0">
-                        <svg viewBox="0 0 130 92" class="w-10 h-7 sm:w-11 sm:h-8 shrink-0" role="img" aria-label="Logo Living by Grace">
-                            <circle cx="46" cy="29" r="9.5" fill="#0F6D9E" />
-                            <circle cx="86" cy="11" r="9.5" fill="#0F6D9E" />
-                            <path d="M15 28 C15 51, 56 51, 61 31 C66 15, 104 15, 106 34" fill="none" stroke="#0F6D9E" stroke-width="8.5" stroke-linecap="butt" />
-                            <text x="65" y="66" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2">LIVING BY</text>
-                            <text x="65" y="85" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="600" letter-spacing="3.2">GRACE</text>
-                        </svg>
+                    <span class="inline-flex items-center justify-center px-2 py-1 rounded-lg bg-white border border-bottle-100 shrink-0">
+                        <img src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia Foundation" class="w-10 h-10 sm:w-11 sm:h-11 object-contain shrink-0">
                     </span>
                     <div class="hidden xl:block leading-tight shrink-0">
-                        <span class="block font-serif font-bold text-xs text-midnight-900 group-hover:text-ocean-700 transition-colors whitespace-nowrap">
+                        <span class="block font-serif font-bold text-xs text-bottle-900 whitespace-nowrap">
                             Solenne Genta Indonesia
                         </span>
-                        <span class="block text-[10px] font-semibold text-slate-500 whitespace-nowrap">
-                            Foundation • Education, Wellness &amp; Legal Provider
+                        <span class="block text-[10px] font-medium text-bottle-700 whitespace-nowrap">
+                            Gerakan Seribu Cinta • Jakarta Barat
                         </span>
                     </div>
                 </a>
 
-                <!-- Menu Navigasi Tengah dalam Kapsul / Gelembung Kotak Bulat -->
-                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center justify-center gap-1.5 xl:gap-2 px-2 py-1.5 rounded-full bg-sand/80 border border-slate-200/80 shadow-inner shrink-0">
-                    <a href="#tentang" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-ocean-700 hover:shadow-xs transition-all whitespace-nowrap shrink-0">Tentang Kami</a>
-                    <a href="#pilar" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-coral-600 hover:shadow-xs transition-all whitespace-nowrap shrink-0">3 Pilar</a>
-                    <a href="#sdgs" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-midnight-900 hover:shadow-xs transition-all whitespace-nowrap shrink-0">UN SDGs</a>
-                    <a href="#galeri-dokumentasi" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-ocean-700 hover:shadow-xs transition-all whitespace-nowrap shrink-0">Galeri Foto</a>
-                    <a href="#rekam-jejak" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-midnight-900 hover:shadow-xs transition-all whitespace-nowrap shrink-0">Rekam Jejak</a>
-                    <a href="#legalitas" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-slate-700 hover:bg-white hover:text-midnight-900 hover:shadow-xs transition-all whitespace-nowrap shrink-0">Legalitas</a>
+                <!-- Menu Navigasi Tengah -->
+                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center justify-center gap-1.5 xl:gap-2 px-2 py-1.5 rounded-full bg-bottle-50 border border-bottle-100 shrink-0">
+                    <a href="#tentang" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">Tentang Kami</a>
+                    <a href="#pilar" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">3 Pilar</a>
+                    <a href="#sdgs" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">UN SDGs</a>
+                    <a href="#galeri-dokumentasi" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">Galeri Foto &amp; Video</a>
+                    <a href="#rekam-jejak" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">Rekam Jejak</a>
+                    <a href="#legalitas" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">Legalitas</a>
                 </nav>
 
                 <!-- Tombol Aksi Utama di Kanan & Tombol Hamburger Mobile -->
                 <div class="flex items-center gap-2 shrink-0">
-                    <a href="#kolaborasi-csr" class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-coral-500 hover:bg-coral-600 text-white text-[11px] sm:text-xs xl:text-sm font-bold shadow-md shadow-coral-500/20 transition-all hover:-translate-y-0.5 whitespace-nowrap shrink-0">
+                    <a href="#kolaborasi-csr" class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-[11px] sm:text-xs xl:text-sm font-semibold transition-colors whitespace-nowrap shrink-0">
                         Kolaborasi CSR
                     </a>
 
-                    <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigasi" class="lg:hidden p-2 rounded-full text-midnight-900 bg-sand/80 hover:bg-sand border border-slate-200/80 transition-colors shrink-0">
-                        <svg id="icon-open" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigasi" class="lg:hidden p-2 rounded-full text-bottle-900 bg-bottle-50 hover:bg-bottle-100 border border-bottle-100 transition-colors shrink-0">
+                        <svg id="icon-open" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
-                        <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                        <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
                         </svg>
                     </button>
@@ -247,109 +153,92 @@
         </div>
 
         <!-- Drawer Navigasi Mobile & Tablet -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-4 pt-3 pb-6 space-y-2 shadow-xl">
-            <a href="#tentang" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-ocean-50 hover:text-ocean-700 transition-colors">Tentang Kami &amp; Visi Misi</a>
-            <a href="#pilar" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-coral-50 hover:text-coral-600 transition-colors">Tiga Pilar Utama</a>
-            <a href="#sdgs" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-ocean-50 hover:text-midnight-900 transition-colors">Keselarasan UN SDGs (3, 4 &amp; 16)</a>
-            <a href="#galeri-dokumentasi" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-ocean-50 hover:text-ocean-700 transition-colors">Galeri Foto Dokumentasi</a>
-            <a href="#rekam-jejak" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-ocean-50 hover:text-midnight-900 transition-colors">Rekam Jejak &amp; Roadmap 2025–2027</a>
-            <a href="#legalitas" class="mobile-link block px-4 py-2.5 rounded-full bg-ivory border border-slate-200/80 text-slate-700 font-semibold text-sm hover:bg-ocean-50 hover:text-midnight-900 transition-colors">Legalitas Kemenkumham RI &amp; Organ</a>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-bottle-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#tentang" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Tentang Kami &amp; Visi Misi</a>
+            <a href="#pilar" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Tiga Pilar Utama</a>
+            <a href="#sdgs" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Keselarasan UN SDGs (3, 4 &amp; 16)</a>
+            <a href="#galeri-dokumentasi" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Galeri Foto &amp; Video Dokumentasi</a>
+            <a href="#rekam-jejak" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Rekam Jejak &amp; Roadmap 2025–2027</a>
+            <a href="#legalitas" class="mobile-link block px-4 py-2.5 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-900 font-semibold text-sm hover:bg-bottle-100 transition-colors">Legalitas &amp; Susunan Organ</a>
             <div class="pt-2">
-                <a href="#kolaborasi-csr" class="mobile-link block w-full px-4 py-3 rounded-full bg-coral-500 text-white font-bold text-xs text-center shadow-md">
+                <a href="#kolaborasi-csr" class="mobile-link block w-full px-4 py-3 rounded-full bg-bottle-700 text-white font-semibold text-xs text-center">
                     Kolaborasi CSR
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- ==================== 2. HERO SECTION (JUDUL BESAR RATA TENGAH) ==================== -->
-    <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-midnight-900 via-midnight-800 to-ocean-700 text-white pt-14 pb-20 lg:pt-20 lg:pb-28">
-        <!-- Warm & Ocean Ambient Glows -->
-        <div class="absolute inset-0 pointer-events-none overflow-hidden">
-            <div class="absolute -top-28 left-1/2 -translate-x-1/2 w-[760px] h-[420px] rounded-full bg-ocean-500/25 blur-[120px]"></div>
-            <div class="absolute bottom-0 -left-20 w-96 h-96 rounded-full bg-coral-500/20 blur-[110px]"></div>
-            <div class="absolute top-1/3 -right-20 w-96 h-96 rounded-full bg-amber-400/15 blur-[110px]"></div>
-        </div>
-
+    <!-- ==================== 2. HERO SECTION / SLIDE 1 (LOGO 19:6 + JUDUL BESAR RATA TENGAH) ==================== -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-b from-bottle-900 via-bottle-800 to-bottle-700 text-white pt-12 pb-20 lg:pt-16 lg:pb-24">
         <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Brand Emblem Badge di Tengah -->
-            <div class="flex justify-center mb-6">
-                <div class="inline-flex items-center gap-3.5 px-5 py-2.5 rounded-2xl bg-white/95 text-midnight-900 shadow-xl border border-white/40" data-logo-slot="hero">
-                    <svg viewBox="0 0 130 96" class="w-11 h-9 shrink-0" role="img" aria-label="Logo Living by Grace">
-                        <circle cx="46" cy="30" r="9.5" fill="#0F6D9E" />
-                        <circle cx="86" cy="11" r="9.5" fill="#0F6D9E" />
-                        <path d="M15 29 C15 53, 56 53, 61 32 C66 15, 104 15, 106 35" fill="none" stroke="#0F6D9E" stroke-width="8.5" stroke-linecap="butt" />
-                        <text x="65" y="68" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2">LIVING BY</text>
-                        <text x="65" y="88" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="600" letter-spacing="3.5">GRACE</text>
-                    </svg>
-                    <div class="text-left border-l border-slate-200 pl-3.5">
-                        <span class="block font-serif font-bold text-sm sm:text-base text-midnight-900 leading-tight">
-                            Solenne Genta Indonesia Foundation
-                        </span>
-                        <span class="block text-[11px] font-bold uppercase tracking-wider text-ocean-600">
-                            Living by Grace Community • Jakarta Barat
-                        </span>
-                    </div>
+            <!-- Logo Slide 1 (Rasio 19:6) di Tengah Hero -->
+            <div class="flex justify-center mb-8">
+                <div class="bg-white rounded-2xl p-3 sm:p-5 shadow-editorial border border-bottle-100 w-full max-w-4xl" data-logo-slot="hero">
+                    <img
+                        src="gambar/logo-slide-1.png"
+                        alt="Logo Gerakan Seribu Cinta - Solenne Genta Indonesia Foundation"
+                        class="w-full aspect-[19/6] object-contain mx-auto rounded-lg"
+                    >
                 </div>
             </div>
 
-            <!-- H1 Rata Tengah Wajib -->
-            <div class="max-w-4xl mx-auto text-center space-y-6">
-                <h1 class="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold leading-[1.15] tracking-tight text-white text-center mx-auto">
-                    Mewujudkan Generasi Indonesia <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-coral-400 to-amber-300">Terdidik, Sehat &amp; Berkeadilan.</span>
+            <!-- H1 Rata Tengah -->
+            <div class="max-w-4xl mx-auto text-center space-y-5">
+                <h1 class="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.2] text-white text-center mx-auto">
+                    Mewujudkan Generasi Indonesia <span class="text-bottle-100 underline decoration-white/40 underline-offset-4">Terdidik, Sehat &amp; Berkeadilan.</span>
                 </h1>
 
-                <p class="text-base sm:text-xl text-slate-200 leading-relaxed max-w-3xl mx-auto text-center font-normal">
+                <p class="text-base sm:text-lg text-bottle-50 leading-relaxed max-w-3xl mx-auto text-center font-normal">
                     Kami mengelola tiga sektor utama — <strong class="text-white font-semibold">Pendidikan</strong>, <strong class="text-white font-semibold">Kesehatan</strong>, serta <strong class="text-white font-semibold">Pengembangan Moralitas dengan Pendampingan Hukum</strong> — agar setiap anak, keluarga, dan wilayah terdampak bencana memperoleh kesempatan serta keadilan yang setara.
                 </p>
 
                 <!-- Tombol Aksi Utama & Galeri -->
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-3">
-                    <a href="#kolaborasi-csr" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-coral-500 hover:bg-coral-600 text-white font-bold text-sm sm:text-base shadow-xl shadow-coral-500/25 transition-all hover:-translate-y-0.5">
+                    <a href="#kolaborasi-csr" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-bottle-900 hover:bg-bottle-50 font-semibold text-sm transition-colors">
                         <span>Ajukan Kolaborasi CSR</span>
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                         </svg>
                     </a>
-                    <button type="button" onclick="openGalleryAndScroll()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-ocean-700 hover:bg-ocean-50 font-bold text-sm sm:text-base shadow-lg transition-all hover:-translate-y-0.5">
-                        <svg class="w-4 h-4 text-ocean-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <button type="button" onclick="openGalleryAndScroll()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-bottle-950/60 hover:bg-bottle-950 text-white border border-white/25 font-semibold text-sm transition-colors">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                         </svg>
-                        <span>Lihat Galeri Foto Proposal</span>
+                        <span>Lihat Galeri Foto &amp; Video</span>
                     </button>
                 </div>
             </div>
 
             <!-- Strip Statistik Dampak -->
-            <div class="mt-14 max-w-5xl mx-auto">
-                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 bg-white/10 border border-white/15 backdrop-blur-md rounded-3xl p-6 sm:p-7 shadow-2xl">
+            <div class="mt-12 max-w-5xl mx-auto">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 bg-bottle-950/55 border border-white/15 rounded-2xl p-6 sm:p-7">
                     <div class="text-center p-2">
-                        <div class="font-serif text-3xl sm:text-4xl font-bold text-amber-300">
+                        <div class="font-serif text-3xl sm:text-4xl font-bold text-white">
                             <span class="stat-counter" data-target="3">0</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-white mt-1">Sektor Pengabdian</p>
-                        <p class="text-[11px] text-slate-300 mt-0.5">Pendidikan, Kesehatan &amp; Hukum</p>
+                        <p class="text-xs sm:text-sm font-semibold text-white mt-1">Sektor Pengabdian</p>
+                        <p class="text-[11px] text-bottle-100 mt-0.5">Pendidikan, Kesehatan &amp; Hukum</p>
                     </div>
                     <div class="text-center p-2 border-l border-white/15">
-                        <div class="font-serif text-3xl sm:text-4xl font-bold text-coral-400">
+                        <div class="font-serif text-3xl sm:text-4xl font-bold text-white">
                             <span class="stat-counter" data-target="8">0</span> Area
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-white mt-1">Sumatera Utara (Des 2025)</p>
-                        <p class="text-[11px] text-slate-300 mt-0.5">Misi 2 minggu di 8 titik</p>
+                        <p class="text-xs sm:text-sm font-semibold text-white mt-1">Sumatera Utara (Des 2025)</p>
+                        <p class="text-[11px] text-bottle-100 mt-0.5">Misi 2 minggu di 8 titik</p>
                     </div>
                     <div class="text-center p-2 lg:border-l border-white/15">
-                        <div class="font-serif text-3xl sm:text-4xl font-bold text-emerald-400">
+                        <div class="font-serif text-3xl sm:text-4xl font-bold text-white">
                             <span class="stat-counter" data-target="2">0</span> Desa
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-white mt-1">Tegal, Jateng (Feb 2026)</p>
-                        <p class="text-[11px] text-slate-300 mt-0.5">Padasari &amp; Padareka</p>
+                        <p class="text-xs sm:text-sm font-semibold text-white mt-1">Tegal, Jateng (Feb 2026)</p>
+                        <p class="text-[11px] text-bottle-100 mt-0.5">Padasari &amp; Padareka</p>
                     </div>
                     <div class="text-center p-2 border-l border-white/15">
-                        <div class="font-serif text-3xl sm:text-4xl font-bold text-sky-300">
-                            SDGs <span class="text-lg font-sans font-extrabold">3·4·16</span>
+                        <div class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                            SDGs <span class="text-lg font-sans font-bold">3·4·16</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-white mt-1">Selaras Agenda PBB</p>
-                        <p class="text-[11px] text-slate-300 mt-0.5">Siap untuk Laporan CSR</p>
+                        <p class="text-xs sm:text-sm font-semibold text-white mt-1">Selaras Agenda PBB</p>
+                        <p class="text-[11px] text-bottle-100 mt-0.5">Siap untuk Laporan CSR</p>
                     </div>
                 </div>
             </div>
@@ -357,60 +246,58 @@
     </section>
 
     <!-- ==================== 3. TENTANG KAMI, VISI & MISI ==================== -->
-    <section id="tentang" class="relative z-10 py-20 lg:py-28 bg-ivory/75">
+    <section id="tentang" class="relative z-10 py-20 lg:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-16 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-ocean-50 text-ocean-700 border border-ocean-600/20 text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-14 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-bottle-50 text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Tentang Kami • Living by Grace Community
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Kesenjangan Bukan Soal Kemampuan, Melainkan Soal Kesempatan
                 </h2>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-ocean-600 via-coral-500 to-amber-500 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Latar Belakang & Prinsip Kerja -->
             <div class="grid lg:grid-cols-12 gap-10 items-center mb-14">
                 <div class="lg:col-span-6 space-y-5 reveal-item">
-                    <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-ocean-700">
-                        <span class="w-2.5 h-2.5 rounded-full bg-ocean-600"></span>
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-bottle-700">
+                        <span class="w-2.5 h-2.5 rounded-full bg-bottle-700"></span>
                         <span>Latar Belakang Yayasan</span>
                     </div>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-midnight-900 leading-snug">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-bottle-900 leading-snug">
                         Lahir dari Kolaborasi Pengusaha, Praktisi Bisnis &amp; Pengacara Muda
                     </h3>
-                    <p class="text-slate-600 leading-relaxed text-base">
+                    <p class="text-bottle-950/85 leading-relaxed text-sm sm:text-base">
                         Di banyak daerah, anak-anak masih belajar di ruang kelas tanpa perlindungan layak, atap bocor, bangku rusak, dan buku terbatas. Pada saat yang sama, warga harus menempuh jarak jauh atau menunda pengobatan karena fasilitas kesehatan terdekat belum memadai. Ketika bencana datang, merekalah yang paling lama pulih.
                     </p>
-                    <p class="text-slate-600 leading-relaxed text-base">
-                        <strong class="text-midnight-900">Solenne Genta Indonesia Foundation</strong> (berkedudukan di Jakarta Barat, berjalan bersama komunitas <strong>Living by Grace</strong>) hadir dari semangat pengusaha, konsultan bisnis, praktisi, dan pengacara muda. Tata kelola terukur dari dunia usaha berpadu dengan integritas dan kesadaran hukum dari para praktisi hukum.
+                    <p class="text-bottle-950/85 leading-relaxed text-sm sm:text-base">
+                        <strong class="text-bottle-900">Solenne Genta Indonesia Foundation</strong> (berkedudukan di Jakarta Barat, berjalan bersama komunitas <strong>Living by Grace</strong> dan program <strong>Gerakan Seribu Cinta</strong>) hadir dari semangat pengusaha, konsultan bisnis, praktisi, dan pengacara muda. Tata kelola terukur dari dunia usaha berpadu dengan integritas dan kesadaran hukum dari para praktisi hukum.
                     </p>
                 </div>
 
                 <div class="lg:col-span-6 grid sm:grid-cols-2 gap-6 reveal-item">
-                    <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-card hover:shadow-editorial transition-all">
-                        <div class="w-12 h-12 rounded-2xl bg-coral-50 text-coral-600 flex items-center justify-center mb-5">
+                    <div class="bg-bottle-50 rounded-2xl p-7 border border-bottle-100 shadow-card">
+                        <div class="w-12 h-12 rounded-xl bg-bottle-700 text-white flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                             </svg>
                         </div>
-                        <span class="text-xs font-extrabold uppercase tracking-wider text-coral-600">Prinsip Pertama</span>
-                        <h4 class="font-serif text-xl font-bold text-midnight-900 mt-1 mb-2.5">Berdampak Langsung</h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <span class="text-xs font-bold uppercase tracking-wider text-bottle-700">Prinsip Pertama</span>
+                        <h4 class="font-serif text-lg font-bold text-bottle-900 mt-1 mb-2.5">Berdampak Langsung</h4>
+                        <p class="text-sm text-bottle-950/80 leading-relaxed">
                             Kami tidak hanya hadir sesaat. Sejak berdiri, kami menjalankan pendidikan tambahan, pengobatan gratis berkala, tanggap bencana, serta rencana perbaikan sekolah dan fasilitas kesehatan.
                         </p>
                     </div>
 
-                    <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-card hover:shadow-editorial transition-all">
-                        <div class="w-12 h-12 rounded-2xl bg-ocean-50 text-ocean-600 flex items-center justify-center mb-5">
+                    <div class="bg-bottle-50 rounded-2xl p-7 border border-bottle-100 shadow-card">
+                        <div class="w-12 h-12 rounded-xl bg-bottle-700 text-white flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                             </svg>
                         </div>
-                        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-700">Prinsip Kedua</span>
-                        <h4 class="font-serif text-xl font-bold text-midnight-900 mt-1 mb-2.5">Dapat Dipertanggungjawabkan</h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <span class="text-xs font-bold uppercase tracking-wider text-bottle-700">Prinsip Kedua</span>
+                        <h4 class="font-serif text-lg font-bold text-bottle-900 mt-1 mb-2.5">Dapat Dipertanggungjawabkan</h4>
+                        <p class="text-sm text-bottle-950/80 leading-relaxed">
                             Setiap program disusun dengan rencana kerja disepakati bersama, dokumentasi foto/video di setiap tahap, serta laporan akhir berisi capaian dan jumlah penerima manfaat bagi mitra CSR.
                         </p>
                     </div>
@@ -418,41 +305,41 @@
             </div>
 
             <!-- Visi & 5 Misi -->
-            <div class="bg-sand rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-card reveal-item">
+            <div class="bg-bottle-50 rounded-2xl p-8 sm:p-10 border border-bottle-100 reveal-item">
                 <div class="grid lg:grid-cols-12 gap-10 items-start">
-                    <div class="lg:col-span-5 lg:border-r lg:border-slate-300/80 lg:pr-10">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-ocean-600 text-white text-xs font-extrabold uppercase tracking-widest mb-4">
+                    <div class="lg:col-span-5 lg:border-r lg:border-bottle-100 lg:pr-10">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-bottle-700 text-white text-xs font-bold uppercase tracking-wider mb-4">
                             Visi Yayasan
                         </span>
-                        <blockquote class="font-serif text-xl sm:text-2xl font-semibold leading-relaxed text-midnight-900">
+                        <blockquote class="font-serif text-lg sm:text-xl font-semibold leading-relaxed text-bottle-900">
                             “Mewujudkan generasi Indonesia terdidik dan sehat yang memiliki masa depan yang penuh dengan harapan, berintegritas, dan keluarga yang memiliki kesempatan dan keadilan yang sama di hadapan hukum.”
                         </blockquote>
                     </div>
 
                     <div class="lg:col-span-7">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-coral-500 text-white text-xs font-extrabold uppercase tracking-widest mb-5">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-bottle-800 text-white text-xs font-bold uppercase tracking-wider mb-5">
                             5 Misi Yayasan
                         </span>
                         <ul class="space-y-3.5">
                             <li class="flex items-start gap-3.5">
-                                <span class="w-7 h-7 rounded-full bg-ocean-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
-                                <span class="text-sm sm:text-base text-slate-700 leading-relaxed">Memperluas akses pendidikan bagi anak dan remaja yang belum mendapat kesempatan yang sama.</span>
+                                <span class="w-7 h-7 rounded-full bg-bottle-700 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                <span class="text-sm sm:text-base text-bottle-950/85 leading-relaxed">Memperluas akses pendidikan bagi anak dan remaja yang belum mendapat kesempatan yang sama.</span>
                             </li>
                             <li class="flex items-start gap-3.5">
-                                <span class="w-7 h-7 rounded-full bg-ocean-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
-                                <span class="text-sm sm:text-base text-slate-700 leading-relaxed">Menghadirkan layanan dan fasilitas kesehatan yang layak bagi masyarakat.</span>
+                                <span class="w-7 h-7 rounded-full bg-bottle-700 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                <span class="text-sm sm:text-base text-bottle-950/85 leading-relaxed">Menghadirkan layanan dan fasilitas kesehatan yang layak bagi masyarakat.</span>
                             </li>
                             <li class="flex items-start gap-3.5">
-                                <span class="w-7 h-7 rounded-full bg-ocean-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
-                                <span class="text-sm sm:text-base text-slate-700 leading-relaxed">Menanamkan nilai moral dan pemahaman hukum.</span>
+                                <span class="w-7 h-7 rounded-full bg-bottle-700 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                <span class="text-sm sm:text-base text-bottle-950/85 leading-relaxed">Menanamkan nilai moral dan pemahaman hukum.</span>
                             </li>
                             <li class="flex items-start gap-3.5">
-                                <span class="w-7 h-7 rounded-full bg-ocean-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
-                                <span class="text-sm sm:text-base text-slate-700 leading-relaxed">Hadir cepat dan tepat sasaran bagi masyarakat terdampak bencana maupun golongan yang membutuhkan yang tidak mendapat atensi bantuan yang sesuai.</span>
+                                <span class="w-7 h-7 rounded-full bg-bottle-700 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                                <span class="text-sm sm:text-base text-bottle-950/85 leading-relaxed">Hadir cepat dan tepat sasaran bagi masyarakat terdampak bencana maupun golongan yang membutuhkan yang tidak mendapat atensi bantuan yang sesuai.</span>
                             </li>
                             <li class="flex items-start gap-3.5">
-                                <span class="w-7 h-7 rounded-full bg-ocean-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span>
-                                <span class="text-sm sm:text-base text-slate-700 leading-relaxed">Membangun kolaborasi antara dunia usaha, praktisi hukum, dan masyarakat.</span>
+                                <span class="w-7 h-7 rounded-full bg-bottle-700 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span>
+                                <span class="text-sm sm:text-base text-bottle-950/85 leading-relaxed">Membangun kolaborasi antara dunia usaha, praktisi hukum, dan masyarakat.</span>
                             </li>
                         </ul>
                     </div>
@@ -461,124 +348,109 @@
         </div>
     </section>
 
-    <!-- ==================== 4. TIGA PILAR UTAMA (3D TILT + SVG ANIMATION + MODAL) ==================== -->
-    <section id="pilar" class="relative z-10 py-20 lg:py-28 bg-white/80 backdrop-blur-[2px] border-y border-slate-200/70">
+    <!-- ==================== 4. TIGA PILAR UTAMA ==================== -->
+    <section id="pilar" class="relative z-10 py-20 lg:py-24 bg-bottle-50 border-y border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-16 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-amber-100 text-amber-600 text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-14 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Education • Wellness • Legal Provider
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Tiga Pilar Utama Solenne Genta Indonesia
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
-                    Gerakkan kursor untuk merasakan efek 3D tilt dan animasi ikon SVG, atau klik kartu untuk membuka rincian program dan sasaran penerima manfaat.
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
+                    Klik salah satu pilar untuk melihat rincian program dan target penerima manfaat.
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-coral-500 via-emerald-500 to-ocean-600 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Grid 3 Kartu Pilar Interaktif -->
-            <div class="grid md:grid-cols-3 gap-8 pillar-stage">
-                <!-- PILAR 1: PENDIDIKAN -->
-                <div class="reveal-item" style="transition-delay: 80ms;">
-                    <div onclick="openPillarModal('pendidikan')" class="pillar-card glow-border-coral relative bg-white rounded-3xl p-8 border border-slate-200/90 shadow-card hover:shadow-glow-coral cursor-pointer h-full flex flex-col justify-between group">
-                        <div class="pillar-card-inner">
-                            <div class="flex items-center justify-between mb-7">
-                                <div class="relative w-16 h-16 rounded-2xl bg-gradient-to-br from-coral-50 to-amber-100 text-coral-600 flex items-center justify-center animate-float-slow">
-                                    <span class="absolute inset-0 rounded-2xl border-2 border-coral-400/45 animate-pulse-ring"></span>
-                                    <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-                                        <path class="svg-animated-path" stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- PILAR 1 -->
+                <div class="reveal-item">
+                    <div onclick="openPillarModal('pendidikan')" class="pillar-card bg-white rounded-2xl p-7 border border-bottle-100 shadow-card cursor-pointer h-full flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-bottle-50 border border-bottle-100 text-bottle-700 flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
                                     </svg>
                                 </div>
-                                <span class="px-3.5 py-1 rounded-full bg-coral-100 text-coral-600 text-xs font-extrabold uppercase tracking-wider">
+                                <span class="px-3 py-1 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-800 text-xs font-bold">
                                     Pendidikan
                                 </span>
                             </div>
 
-                            <h3 class="font-serif text-2xl font-bold text-midnight-900 mb-3 group-hover:text-coral-600 transition-colors">
+                            <h3 class="font-serif text-xl font-bold text-bottle-900 mb-2.5">
                                 Pendidikan &amp; Sarana Belajar
                             </h3>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            <p class="text-bottle-950/80 text-sm leading-relaxed mb-6">
                                 Membuka kesempatan belajar yang setara melalui pendidikan tambahan di luar jam sekolah bagi anak wilayah bencana serta perbaikan ruang kelas, sanitasi, dan perlengkapan belajar.
                             </p>
                         </div>
 
-                        <div class="pillar-card-inner pt-4 border-t border-slate-100 flex items-center justify-between">
-                            <span class="px-2.5 py-1 rounded-md bg-sdg4 text-white text-[11px] font-bold">SDG 4 • Quality Education</span>
-                            <span class="inline-flex items-center gap-1 text-xs font-bold text-coral-600 group-hover:translate-x-1 transition-transform">
-                                <span>Lihat Detail</span>
-                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-                            </span>
+                        <div class="pt-4 border-t border-bottle-100 flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-bottle-700 text-white text-[11px] font-semibold">SDG 4 • Quality Education</span>
+                            <span class="text-xs font-bold text-bottle-700 group-hover:underline">Lihat Detail →</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- PILAR 2: KESEHATAN -->
-                <div class="reveal-item" style="transition-delay: 200ms;">
-                    <div onclick="openPillarModal('kesehatan')" class="pillar-card glow-border-emerald relative bg-white rounded-3xl p-8 border border-slate-200/90 shadow-card hover:shadow-glow-emerald cursor-pointer h-full flex flex-col justify-between group">
-                        <div class="pillar-card-inner">
-                            <div class="flex items-center justify-between mb-7">
-                                <div class="relative w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-100 text-emerald-600 flex items-center justify-center animate-float-delayed">
-                                    <span class="absolute inset-0 rounded-2xl border-2 border-emerald-500/45 animate-pulse-ring"></span>
-                                    <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-                                        <path class="svg-animated-path" stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                                        <path class="svg-animated-path" stroke-linecap="round" stroke-linejoin="round" d="M7.5 11.25h2.25l1.125-2.25 2.25 4.5 1.125-2.25h2.25" />
+                <!-- PILAR 2 -->
+                <div class="reveal-item">
+                    <div onclick="openPillarModal('kesehatan')" class="pillar-card bg-white rounded-2xl p-7 border border-bottle-100 shadow-card cursor-pointer h-full flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-bottle-50 border border-bottle-100 text-bottle-700 flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
                                     </svg>
                                 </div>
-                                <span class="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-extrabold uppercase tracking-wider">
+                                <span class="px-3 py-1 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-800 text-xs font-bold">
                                     Kesehatan
                                 </span>
                             </div>
 
-                            <h3 class="font-serif text-2xl font-bold text-midnight-900 mb-3 group-hover:text-emerald-700 transition-colors">
+                            <h3 class="font-serif text-xl font-bold text-bottle-900 mb-2.5">
                                 Kesehatan &amp; Fasilitas Medis
                             </h3>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            <p class="text-bottle-950/80 text-sm leading-relaxed mb-6">
                                 Menghadirkan pengobatan gratis dan pemeriksaan medis oleh dokter serta perawat, penyaluran obat-obatan dan alat kesehatan, serta upaya perbaikan fasilitas kesehatan warga.
                             </p>
                         </div>
 
-                        <div class="pillar-card-inner pt-4 border-t border-slate-100 flex items-center justify-between">
-                            <span class="px-2.5 py-1 rounded-md bg-sdg3 text-white text-[11px] font-bold">SDG 3 • Good Health</span>
-                            <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:translate-x-1 transition-transform">
-                                <span>Lihat Detail</span>
-                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-                            </span>
+                        <div class="pt-4 border-t border-bottle-100 flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-bottle-700 text-white text-[11px] font-semibold">SDG 3 • Good Health</span>
+                            <span class="text-xs font-bold text-bottle-700 group-hover:underline">Lihat Detail →</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- PILAR 3: MORALITAS & HUKUM -->
-                <div class="reveal-item" style="transition-delay: 320ms;">
-                    <div onclick="openPillarModal('hukum')" class="pillar-card glow-border-ocean relative bg-white rounded-3xl p-8 border border-slate-200/90 shadow-card hover:shadow-glow-ocean cursor-pointer h-full flex flex-col justify-between group">
-                        <div class="pillar-card-inner">
-                            <div class="flex items-center justify-between mb-7">
-                                <div class="relative w-16 h-16 rounded-2xl bg-gradient-to-br from-ocean-50 to-sky-100 text-ocean-600 flex items-center justify-center animate-float-slow">
-                                    <span class="absolute inset-0 rounded-2xl border-2 border-ocean-600/45 animate-pulse-ring"></span>
-                                    <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-                                        <path class="svg-animated-path" stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0012 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 01-2.031.352 5.988 5.988 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 01-2.031.352 5.989 5.989 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971z" />
+                <!-- PILAR 3 -->
+                <div class="reveal-item">
+                    <div onclick="openPillarModal('hukum')" class="pillar-card bg-white rounded-2xl p-7 border border-bottle-100 shadow-card cursor-pointer h-full flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-bottle-50 border border-bottle-100 text-bottle-700 flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0012 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 01-2.031.352 5.988 5.988 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 01-2.031.352 5.989 5.989 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971z" />
                                     </svg>
                                 </div>
-                                <span class="px-3.5 py-1 rounded-full bg-ocean-100 text-ocean-700 text-xs font-extrabold uppercase tracking-wider">
+                                <span class="px-3 py-1 rounded-full bg-bottle-50 border border-bottle-100 text-bottle-800 text-xs font-bold">
                                     Moralitas &amp; Hukum
                                 </span>
                             </div>
 
-                            <h3 class="font-serif text-2xl font-bold text-midnight-900 mb-3 group-hover:text-ocean-700 transition-colors">
+                            <h3 class="font-serif text-xl font-bold text-bottle-900 mb-2.5">
                                 Moralitas &amp; Pendampingan Hukum
                             </h3>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            <p class="text-bottle-950/80 text-sm leading-relaxed mb-6">
                                 Menumbuhkan karakter, etika, dan kesadaran hukum dasar, serta membantu masyarakat yang membutuhkan bantuan hukum namun tidak memiliki ruang strategi dan kesempatan untuk dibela.
                             </p>
                         </div>
 
-                        <div class="pillar-card-inner pt-4 border-t border-slate-100 flex items-center justify-between">
-                            <span class="px-2.5 py-1 rounded-md bg-sdg16 text-white text-[11px] font-bold">SDG 16 • Justice</span>
-                            <span class="inline-flex items-center gap-1 text-xs font-bold text-ocean-700 group-hover:translate-x-1 transition-transform">
-                                <span>Lihat Detail</span>
-                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-                            </span>
+                        <div class="pt-4 border-t border-bottle-100 flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-bottle-700 text-white text-[11px] font-semibold">SDG 16 • Justice</span>
+                            <span class="text-xs font-bold text-bottle-700 group-hover:underline">Lihat Detail →</span>
                         </div>
                     </div>
                 </div>
@@ -587,33 +459,33 @@
     </section>
 
     <!-- Modal Detail 3 Pilar -->
-    <div id="pillar-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnight-950/70 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-9 shadow-2xl border border-slate-200 relative">
-            <button type="button" onclick="closePillarModal()" aria-label="Tutup Modal Pilar" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors">
+    <div id="pillar-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-bottle-950/65">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-editorial border border-bottle-100 relative">
+            <button type="button" onclick="closePillarModal()" aria-label="Tutup Modal Pilar" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-bottle-50 hover:bg-bottle-100 text-bottle-900 flex items-center justify-center">
                 <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
             </button>
-            <div id="modal-badge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3"></div>
-            <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-midnight-900 mb-3"></h3>
-            <p id="modal-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6"></p>
-            <div class="grid sm:grid-cols-2 gap-4 bg-ivory p-5 rounded-2xl border border-slate-200/80 mb-6">
+            <div id="modal-badge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3"></div>
+            <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-bottle-900 mb-3"></h3>
+            <p id="modal-desc" class="text-bottle-950/80 text-sm leading-relaxed mb-6"></p>
+            <div class="grid sm:grid-cols-2 gap-4 bg-bottle-50 p-5 rounded-xl border border-bottle-100 mb-6">
                 <div>
-                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">Target Penerima Manfaat</span>
-                    <p id="modal-target" class="text-sm font-semibold text-midnight-900 mt-1"></p>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Target Penerima Manfaat</span>
+                    <p id="modal-target" class="text-sm font-semibold text-bottle-900 mt-1"></p>
                 </div>
                 <div>
-                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">Keterkaitan UN SDGs</span>
-                    <p id="modal-sdg" class="text-sm font-semibold text-midnight-900 mt-1"></p>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Keterkaitan UN SDGs</span>
+                    <p id="modal-sdg" class="text-sm font-semibold text-bottle-900 mt-1"></p>
                 </div>
             </div>
             <div>
-                <h4 class="text-xs font-extrabold uppercase tracking-wider text-midnight-900 mb-3">Fokus &amp; Bentuk Pelaksanaan:</h4>
-                <ul id="modal-methods" class="space-y-2.5 text-sm text-slate-700"></ul>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-bottle-900 mb-3">Fokus &amp; Bentuk Pelaksanaan:</h4>
+                <ul id="modal-methods" class="space-y-2.5 text-sm text-bottle-950/85"></ul>
             </div>
-            <div class="mt-7 pt-5 border-t border-slate-100 flex flex-wrap justify-between items-center gap-3">
-                <a href="#kolaborasi-csr" onclick="closePillarModal()" class="px-6 py-3 rounded-full bg-coral-500 hover:bg-coral-600 text-white text-xs sm:text-sm font-bold transition-colors">
+            <div class="mt-7 pt-5 border-t border-bottle-100 flex flex-wrap justify-between items-center gap-3">
+                <a href="#kolaborasi-csr" onclick="closePillarModal()" class="px-6 py-3 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-xs sm:text-sm font-semibold">
                     Kolaborasikan Pilar Ini dalam CSR
                 </a>
-                <button type="button" onclick="closePillarModal()" class="px-5 py-3 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold">
+                <button type="button" onclick="closePillarModal()" class="px-5 py-3 rounded-full bg-bottle-50 hover:bg-bottle-100 text-bottle-900 text-xs sm:text-sm font-semibold">
                     Tutup
                 </button>
             </div>
@@ -621,79 +493,76 @@
     </div>
 
     <!-- ==================== 5. INTEGRASI UN SDGs (GOAL 3, 4 & 16) ==================== -->
-    <section id="sdgs" class="relative z-10 py-20 lg:py-28 bg-ivory/70">
+    <section id="sdgs" class="relative z-10 py-20 lg:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-14 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-ocean-50 text-ocean-700 border border-ocean-600/20 text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-12 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-bottle-50 text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Agenda Pembangunan Berkelanjutan • sdgs.un.org/goals
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Keselarasan dengan UN SDGs Tujuan 3, 4 &amp; 16
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
                     Selaras dengan Tujuan 3 (Kehidupan Sehat dan Sejahtera), Tujuan 4 (Pendidikan Berkualitas), dan Tujuan 16 (Perdamaian, Keadilan, dan Kelembagaan yang Tangguh) untuk memudahkan pelaporan CSR &amp; keberlanjutan perusahaan.
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-[#4C9F38] via-[#C5192D] to-[#00689D] rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Tab Interaktif Goal 3, 4 & 16 -->
             <div class="grid md:grid-cols-3 gap-6 mb-8 reveal-item" role="tablist" aria-label="Tujuan UN SDGs">
-                <button type="button" onclick="selectSdg('sdg3')" id="tab-sdg3" class="sdg-tab text-left rounded-3xl p-6 sm:p-7 transition-all border-2 border-sdg3 bg-[#4C9F38] text-white shadow-xl">
-                    <div class="flex items-start justify-between mb-4">
-                        <span class="font-serif text-4xl sm:text-5xl font-bold leading-none">3</span>
-                        <span class="px-3 py-1 rounded-full bg-black/20 text-[11px] font-extrabold uppercase tracking-wider">UN SDG Goal 3</span>
+                <button type="button" onclick="selectSdg('sdg3')" id="tab-sdg3" class="sdg-tab text-left rounded-2xl p-6 transition-all border-2 border-bottle-700 bg-bottle-700 text-white shadow-card">
+                    <div class="flex items-start justify-between mb-3">
+                        <span class="font-serif text-3xl sm:text-4xl font-bold leading-none">3</span>
+                        <span class="px-3 py-1 rounded-full bg-white/15 text-[11px] font-bold uppercase tracking-wider">UN SDG Goal 3</span>
                     </div>
-                    <h3 class="font-bold text-base sm:text-lg uppercase tracking-wide leading-snug">Good Health and Well-Being</h3>
-                    <p class="text-xs text-white/90 mt-1 font-medium">Kehidupan Sehat dan Sejahtera</p>
+                    <h3 class="font-bold text-base uppercase tracking-wide leading-snug">Good Health and Well-Being</h3>
+                    <p class="text-xs text-bottle-50 mt-1">Kehidupan Sehat dan Sejahtera</p>
                 </button>
 
-                <button type="button" onclick="selectSdg('sdg4')" id="tab-sdg4" class="sdg-tab text-left rounded-3xl p-6 sm:p-7 transition-all border-2 border-slate-200 bg-white hover:border-sdg4/50 text-midnight-900 shadow-card">
-                    <div class="flex items-start justify-between mb-4">
-                        <span class="font-serif text-4xl sm:text-5xl font-bold leading-none text-sdg4">4</span>
-                        <span class="px-3 py-1 rounded-full bg-red-100 text-sdg4 text-[11px] font-extrabold uppercase tracking-wider">UN SDG Goal 4</span>
+                <button type="button" onclick="selectSdg('sdg4')" id="tab-sdg4" class="sdg-tab text-left rounded-2xl p-6 transition-all border-2 border-bottle-100 bg-white hover:border-bottle-700 text-bottle-900 shadow-card">
+                    <div class="flex items-start justify-between mb-3">
+                        <span class="font-serif text-3xl sm:text-4xl font-bold leading-none text-bottle-700">4</span>
+                        <span class="px-3 py-1 rounded-full bg-bottle-50 text-bottle-800 text-[11px] font-bold uppercase tracking-wider">UN SDG Goal 4</span>
                     </div>
-                    <h3 class="font-bold text-base sm:text-lg uppercase tracking-wide leading-snug">Quality Education</h3>
-                    <p class="text-xs text-slate-600 mt-1 font-medium">Pendidikan Berkualitas</p>
+                    <h3 class="font-bold text-base uppercase tracking-wide leading-snug">Quality Education</h3>
+                    <p class="text-xs text-bottle-950/75 mt-1">Pendidikan Berkualitas</p>
                 </button>
 
-                <button type="button" onclick="selectSdg('sdg16')" id="tab-sdg16" class="sdg-tab text-left rounded-3xl p-6 sm:p-7 transition-all border-2 border-slate-200 bg-white hover:border-sdg16/50 text-midnight-900 shadow-card">
-                    <div class="flex items-start justify-between mb-4">
-                        <span class="font-serif text-4xl sm:text-5xl font-bold leading-none text-sdg16">16</span>
-                        <span class="px-3 py-1 rounded-full bg-sky-100 text-sdg16 text-[11px] font-extrabold uppercase tracking-wider">UN SDG Goal 16</span>
+                <button type="button" onclick="selectSdg('sdg16')" id="tab-sdg16" class="sdg-tab text-left rounded-2xl p-6 transition-all border-2 border-bottle-100 bg-white hover:border-bottle-700 text-bottle-900 shadow-card">
+                    <div class="flex items-start justify-between mb-3">
+                        <span class="font-serif text-3xl sm:text-4xl font-bold leading-none text-bottle-700">16</span>
+                        <span class="px-3 py-1 rounded-full bg-bottle-50 text-bottle-800 text-[11px] font-bold uppercase tracking-wider">UN SDG Goal 16</span>
                     </div>
-                    <h3 class="font-bold text-base sm:text-lg uppercase tracking-wide leading-snug">Peace, Justice &amp; Strong Institutions</h3>
-                    <p class="text-xs text-slate-600 mt-1 font-medium">Perdamaian, Keadilan &amp; Kelembagaan Tangguh</p>
+                    <h3 class="font-bold text-base uppercase tracking-wide leading-snug">Peace, Justice &amp; Strong Institutions</h3>
+                    <p class="text-xs text-bottle-950/75 mt-1">Perdamaian, Keadilan &amp; Kelembagaan Tangguh</p>
                 </button>
             </div>
 
-            <!-- Panel Detail SDGs -->
-            <div class="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-editorial reveal-item">
+            <div class="bg-bottle-50 border border-bottle-100 rounded-2xl p-6 sm:p-10 reveal-item">
                 <!-- SDG 3 -->
                 <div id="panel-sdg3" class="sdg-panel grid lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-5 space-y-4">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#4C9F38] text-white text-xs font-extrabold tracking-wider">TUJUAN 3 • KEHIDUPAN SEHAT DAN SEJAHTERA</span>
-                        <h4 class="font-serif text-2xl sm:text-3xl font-bold text-midnight-900">Good Health and Well-Being</h4>
-                        <div class="p-4 rounded-2xl bg-ivory border-l-4 border-[#4C9F38]">
-                            <p class="text-[11px] uppercase font-extrabold text-slate-400 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
-                            <p class="font-serif italic text-midnight-900 text-base">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-bottle-700 text-white text-xs font-bold tracking-wider">TUJUAN 3 • KEHIDUPAN SEHAT DAN SEJAHTERA</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-bottle-900">Good Health and Well-Being</h4>
+                        <div class="p-4 rounded-xl bg-white border-l-4 border-bottle-700">
+                            <p class="text-[11px] uppercase font-bold text-bottle-700 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
+                            <p class="font-serif text-bottle-900 text-sm sm:text-base">
                                 “Ensure healthy lives and promote well-being for all at all ages.”
                             </p>
                         </div>
-                        <a href="https://sdgs.un.org/goals/goal3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#4C9F38] hover:underline">
+                        <a href="https://sdgs.un.org/goals/goal3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-bottle-700 hover:underline">
                             <span>Referensi Resmi Goal 3 di sdgs.un.org</span>
                             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                         </a>
                     </div>
-                    <div class="lg:col-span-7 bg-ivory rounded-2xl p-6 sm:p-8 border border-slate-200/70 space-y-4">
-                        <h5 class="font-extrabold text-midnight-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
-                        <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                    <div class="lg:col-span-7 bg-white rounded-xl p-6 sm:p-8 border border-bottle-100 space-y-4">
+                        <h5 class="font-bold text-bottle-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
+                        <ul class="space-y-3 text-sm sm:text-base text-bottle-950/85">
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#4C9F38] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Pengobatan Gratis Berkala &amp; Tanggap Bencana:</strong> Pemeriksaan kesehatan oleh dokter/perawat serta distribusi obat-obatan dan alat kesehatan di Sumatera Utara dan Tegal.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#4C9F38] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Upaya Fasilitas Kesehatan &amp; Sanitasi:</strong> Perbaikan sanitasi (toilet &amp; sarana air bersih) serta perbaikan/pengadaan alat penunjang di fasilitas kesehatan.</span>
                             </li>
                         </ul>
@@ -703,28 +572,28 @@
                 <!-- SDG 4 -->
                 <div id="panel-sdg4" class="sdg-panel hidden grid lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-5 space-y-4">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#C5192D] text-white text-xs font-extrabold tracking-wider">TUJUAN 4 • PENDIDIKAN BERKUALITAS</span>
-                        <h4 class="font-serif text-2xl sm:text-3xl font-bold text-midnight-900">Quality Education</h4>
-                        <div class="p-4 rounded-2xl bg-ivory border-l-4 border-[#C5192D]">
-                            <p class="text-[11px] uppercase font-extrabold text-slate-400 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
-                            <p class="font-serif italic text-midnight-900 text-base">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-bottle-700 text-white text-xs font-bold tracking-wider">TUJUAN 4 • PENDIDIKAN BERKUALITAS</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-bottle-900">Quality Education</h4>
+                        <div class="p-4 rounded-xl bg-white border-l-4 border-bottle-700">
+                            <p class="text-[11px] uppercase font-bold text-bottle-700 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
+                            <p class="font-serif text-bottle-900 text-sm sm:text-base">
                                 “Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.”
                             </p>
                         </div>
-                        <a href="https://sdgs.un.org/goals/goal4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#C5192D] hover:underline">
+                        <a href="https://sdgs.un.org/goals/goal4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-bottle-700 hover:underline">
                             <span>Referensi Resmi Goal 4 di sdgs.un.org</span>
                             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                         </a>
                     </div>
-                    <div class="lg:col-span-7 bg-ivory rounded-2xl p-6 sm:p-8 border border-slate-200/70 space-y-4">
-                        <h5 class="font-extrabold text-midnight-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
-                        <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                    <div class="lg:col-span-7 bg-white rounded-xl p-6 sm:p-8 border border-bottle-100 space-y-4">
+                        <h5 class="font-bold text-bottle-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
+                        <ul class="space-y-3 text-sm sm:text-base text-bottle-950/85">
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#C5192D] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Pendidikan Tambahan di Lokasi Bencana:</strong> Kegiatan belajar di luar jam sekolah bagi anak dan remaja putus sekolah/terdampak bencana beserta pengenalan nilai moral dan hukum dasar.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#C5192D] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Perbaikan Sekolah &amp; Perlengkapan Belajar:</strong> Renovasi atap, dinding, lantai, pintu, jendela, serta pengadaan meja, kursi, papan tulis, dan buku.</span>
                             </li>
                         </ul>
@@ -734,28 +603,28 @@
                 <!-- SDG 16 -->
                 <div id="panel-sdg16" class="sdg-panel hidden grid lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-5 space-y-4">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#00689D] text-white text-xs font-extrabold tracking-wider">TUJUAN 16 • PERDAMAIAN, KEADILAN &amp; KELEMBAGAAN TANGGUH</span>
-                        <h4 class="font-serif text-2xl sm:text-3xl font-bold text-midnight-900">Peace, Justice and Strong Institutions</h4>
-                        <div class="p-4 rounded-2xl bg-ivory border-l-4 border-[#00689D]">
-                            <p class="text-[11px] uppercase font-extrabold text-slate-400 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
-                            <p class="font-serif italic text-midnight-900 text-base">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-bottle-700 text-white text-xs font-bold tracking-wider">TUJUAN 16 • PERDAMAIAN, KEADILAN &amp; KELEMBAGAAN TANGGUH</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-bottle-900">Peace, Justice and Strong Institutions</h4>
+                        <div class="p-4 rounded-xl bg-white border-l-4 border-bottle-700">
+                            <p class="text-[11px] uppercase font-bold text-bottle-700 tracking-wider mb-1">Kerangka UN SDGs (sdgs.un.org/goals)</p>
+                            <p class="font-serif text-bottle-900 text-sm sm:text-base">
                                 “Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build effective, accountable and inclusive institutions at all levels.”
                             </p>
                         </div>
-                        <a href="https://sdgs.un.org/goals/goal16" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#00689D] hover:underline">
+                        <a href="https://sdgs.un.org/goals/goal16" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-bottle-700 hover:underline">
                             <span>Referensi Resmi Goal 16 di sdgs.un.org</span>
                             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                         </a>
                     </div>
-                    <div class="lg:col-span-7 bg-ivory rounded-2xl p-6 sm:p-8 border border-slate-200/70 space-y-4">
-                        <h5 class="font-extrabold text-midnight-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
-                        <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                    <div class="lg:col-span-7 bg-white rounded-xl p-6 sm:p-8 border border-bottle-100 space-y-4">
+                        <h5 class="font-bold text-bottle-900 text-sm uppercase tracking-wider">Kaitan Langsung dengan Program Yayasan:</h5>
+                        <ul class="space-y-3 text-sm sm:text-base text-bottle-950/85">
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#00689D] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Moralitas, Pemahaman Hukum &amp; Pendampingan Hukum:</strong> Menumbuhkan karakter, kesadaran hukum dasar, serta mendampingi masyarakat yang membutuhkan bantuan hukum namun belum memiliki ruang strategi untuk dibela.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#00689D] mt-2 shrink-0"></span>
+                                <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                                 <span><strong>Akuntabilitas &amp; Tata Kelola Transparan:</strong> Dikawal praktisi hukum dan profesional bisnis dengan rencana kerja, dokumentasi tiap tahap, dan laporan akhir bagi mitra.</span>
                             </li>
                         </ul>
@@ -765,241 +634,232 @@
         </div>
     </section>
 
-    <!-- ==================== 6. GALERI FOTO DOKUMENTASI PROPOSAL (HALAMAN 4–8) ==================== -->
-    <section id="galeri-dokumentasi" class="relative z-10 py-20 lg:py-28 bg-white/80 backdrop-blur-[2px] border-t border-slate-200/70">
+    <!-- ==================== 6. GALERI FOTO (foto-1 s.d. foto-73) & VIDEO (video-1 s.d. video-7) ==================== -->
+    <section id="galeri-dokumentasi" class="relative z-10 py-20 lg:py-24 bg-bottle-50 border-t border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
             <div class="max-w-3xl mx-auto text-center mb-10 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-ocean-50 text-ocean-700 border border-ocean-600/20 text-xs font-extrabold uppercase tracking-widest mb-3">
-                    Dokumentasi Lapangan • Proposal Hal. 4–8
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
+                    Dokumentasi Lapangan • Folder gambar/
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
-                    Galeri Dokumentasi Kegiatan &amp; Tanggap Bencana
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
+                    Galeri Foto &amp; Video Dokumentasi
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
-                    Buka atau tutup galeri, saring berdasarkan lokasi dan jenis kegiatan dari proposal, lalu klik kartu dokumentasi untuk memperbesar tampilan detailnya.
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
+                    Memuat <strong>73 foto</strong> (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">gambar/foto-1.jpg</code> s.d. <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">gambar/foto-73.jpg</code>) dan <strong>7 video</strong> (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">video-1.mp4</code> s.d. <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-bottle-100">video-7.mp4</code>).
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-ocean-600 via-coral-500 to-emerald-500 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Kontrol Buka/Tutup Galeri & Catatan Transparansi Visual -->
-            <div class="max-w-4xl mx-auto mb-8 bg-ivory border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 reveal-item">
-                <div class="text-xs sm:text-sm text-slate-600 text-center sm:text-left">
-                    <strong class="text-midnight-900">Catatan Dokumentasi:</strong> Visual di bawah ini dirender langsung dari adegan &amp; konteks dokumentasi pada <strong>Halaman 4–8 Proposal</strong> (karena file foto mentah terpisah tidak dilampirkan) dan siap diganti dengan file foto asli.
+            <!-- Kontrol Buka/Tutup Galeri -->
+            <div class="max-w-4xl mx-auto mb-8 bg-white border border-bottle-100 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 reveal-item">
+                <div class="text-xs sm:text-sm text-bottle-950/80 text-center sm:text-left">
+                    <strong class="text-bottle-900">Struktur Folder:</strong> Letakkan <code class="font-mono">foto-1</code> s.d. <code class="font-mono">foto-73</code>, <code class="font-mono">logo-ujung-kiri-atas</code>, dan <code class="font-mono">logo-slide-1</code> di dalam folder <strong class="text-bottle-900">gambar</strong> di repositori GitHub.
                 </div>
-                <button id="toggle-gallery-btn" type="button" onclick="toggleGalleryVisibility()" class="px-5 py-2.5 rounded-full bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-bold shrink-0 shadow-md transition-all">
+                <button id="toggle-gallery-btn" type="button" onclick="toggleGalleryVisibility()" class="px-5 py-2.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-xs sm:text-sm font-semibold shrink-0 transition-colors">
                     Sembunyikan Galeri
                 </button>
             </div>
 
-            <!-- Kontainer Galeri Interaktif -->
-            <div id="gallery-content-wrapper" class="space-y-8">
-                <!-- Filter Lokasi & Kegiatan -->
-                <div class="flex flex-wrap justify-center gap-2">
-                    <button type="button" onclick="filterGallery('all', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-midnight-900 text-white shadow-sm transition-all">
-                        Semua Dokumentasi (8)
-                    </button>
-                    <button type="button" onclick="filterGallery('sumatera', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-ivory text-slate-700 border border-slate-200 hover:border-ocean-600 transition-all">
-                        Sumatera Utara (Des 2025)
-                    </button>
-                    <button type="button" onclick="filterGallery('tegal', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-ivory text-slate-700 border border-slate-200 hover:border-ocean-600 transition-all">
-                        Tegal, Jateng (Feb 2026)
-                    </button>
-                    <button type="button" onclick="filterGallery('pendidikan', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-ivory text-slate-700 border border-slate-200 hover:border-ocean-600 transition-all">
-                        Pendidikan Tambahan
-                    </button>
-                    <button type="button" onclick="filterGallery('kesehatan', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-ivory text-slate-700 border border-slate-200 hover:border-ocean-600 transition-all">
-                        Kesehatan &amp; Obat Gratis
-                    </button>
-                    <button type="button" onclick="filterGallery('bantuan', this)" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-ivory text-slate-700 border border-slate-200 hover:border-ocean-600 transition-all">
-                        Sembako, Bencana &amp; Posko
-                    </button>
+            <div id="gallery-content-wrapper" class="space-y-12">
+                <!-- Bagian 7 Video -->
+                <div>
+                    <div class="flex items-center justify-between border-b border-bottle-100 pb-3 mb-6">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Video (video-1 s.d. video-7)</h3>
+                        <span class="text-xs font-semibold text-bottle-700">7 Video</span>
+                    </div>
+                    <div id="video-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
                 </div>
 
-                <!-- Grid Kartu Galeri -->
-                <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+                <!-- Bagian 73 Foto -->
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-bottle-100 pb-3 mb-6">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Foto (foto-1 s.d. foto-73)</h3>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="setPhotoPage(1, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-bottle-700 text-white">
+                                Foto 1 – 25
+                            </button>
+                            <button type="button" onclick="setPhotoPage(2, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-50">
+                                Foto 26 – 50
+                            </button>
+                            <button type="button" onclick="setPhotoPage(3, this)" class="photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-50">
+                                Foto 51 – 73
+                            </button>
+                        </div>
+                    </div>
+                    <div id="photo-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Modal Lightbox Galeri Foto -->
-    <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnight-950/80 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-slate-200 relative">
-            <button type="button" onclick="closeLightbox()" aria-label="Tutup Lightbox" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-midnight-900 shadow-md flex items-center justify-center transition-colors">
-                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    <!-- Modal Lightbox Foto -->
+    <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-bottle-950/75">
+        <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-editorial border border-bottle-100 relative">
+            <button type="button" onclick="closeLightbox()" aria-label="Tutup Lightbox" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-white text-bottle-900 border border-bottle-100 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
             </button>
-
-            <div id="lightbox-canvas-wrap" class="bg-midnight-900 flex items-center justify-center p-4 sm:p-6"></div>
-
-            <div class="p-6 sm:p-7 space-y-3">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span id="lightbox-page" class="px-3 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-extrabold uppercase tracking-wider"></span>
-                    <span id="lightbox-date" class="text-xs font-bold text-slate-500"></span>
+            <div class="bg-bottle-950 flex items-center justify-center p-4">
+                <img id="lightbox-img" src="" alt="" class="max-h-[65vh] w-auto object-contain rounded-lg">
+            </div>
+            <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                    <h3 id="lightbox-title" class="font-serif text-base sm:text-lg font-bold text-bottle-900"></h3>
+                    <p id="lightbox-path" class="text-xs text-bottle-700 font-mono mt-0.5"></p>
                 </div>
-                <h3 id="lightbox-title" class="font-serif text-xl sm:text-2xl font-bold text-midnight-900"></h3>
-                <p id="lightbox-location" class="text-xs font-bold text-coral-600"></p>
-                <p id="lightbox-desc" class="text-sm text-slate-600 leading-relaxed"></p>
-                <p class="text-[11px] text-slate-400 pt-2 border-t border-slate-100">
-                    *Ilustrasi canvas dirender dari dokumentasi halaman proposal; dapat dihubungkan langsung ke file foto asli saat deployment.
-                </p>
+                <button type="button" onclick="closeLightbox()" class="px-4 py-2 rounded-full bg-bottle-700 text-white text-xs font-semibold">
+                    Tutup
+                </button>
             </div>
         </div>
     </div>
 
     <!-- ==================== 7. REKAM JEJAK & ROADMAP 2025–2027 ==================== -->
-    <section id="rekam-jejak" class="relative z-10 py-20 lg:py-28 bg-ivory/75 border-t border-slate-200/80">
+    <section id="rekam-jejak" class="relative z-10 py-20 lg:py-24 bg-white border-t border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-12 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-coral-100 text-coral-600 text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-10 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-bottle-50 text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Rekam Jejak &amp; Rencana Lanjutan (2025–2027)
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Perjalanan Lapangan &amp; Peta Jalan Keberlanjutan
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
                     Dari tanggap bencana di Sumatera Utara dan Tegal hingga bantuan berkelanjutan di Indonesia bagian Timur serta perbaikan sekolah dan fasilitas kesehatan.
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-coral-500 to-ocean-600 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <!-- Filter Timeline -->
-            <div class="flex flex-wrap justify-center gap-2.5 mb-12 reveal-item">
-                <button type="button" onclick="filterTimeline('all', this)" class="timeline-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-midnight-900 text-white shadow-md transition-all">
+            <div class="flex flex-wrap justify-center gap-2 mb-10 reveal-item">
+                <button type="button" onclick="filterTimeline('all', this)" class="timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-700 text-white">
                     Semua Tahap (2025–2027)
                 </button>
-                <button type="button" onclick="filterTimeline('sumatera', this)" class="timeline-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-midnight-900 transition-all">
+                <button type="button" onclick="filterTimeline('sumatera', this)" class="timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100">
                     Des 2025 • Sumatera Utara
                 </button>
-                <button type="button" onclick="filterTimeline('tegal', this)" class="timeline-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-midnight-900 transition-all">
+                <button type="button" onclick="filterTimeline('tegal', this)" class="timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100">
                     Feb 2026 • Tegal, Jateng
                 </button>
-                <button type="button" onclick="filterTimeline('timur', this)" class="timeline-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-midnight-900 transition-all">
+                <button type="button" onclick="filterTimeline('timur', this)" class="timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100">
                     Nov–Des 2026 • Indonesia Timur
                 </button>
-                <button type="button" onclick="filterTimeline('revitalisasi', this)" class="timeline-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-midnight-900 transition-all">
+                <button type="button" onclick="filterTimeline('revitalisasi', this)" class="timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100">
                     Des 2026 / Awal 2027 • Sekolah &amp; Faskes
                 </button>
             </div>
 
-            <!-- 4 Kartu Tahapan -->
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- 1. Desember 2025 Sumatera Utara -->
-                <article data-phase="sumatera" class="timeline-card bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-card flex flex-col justify-between">
+            <div class="grid md:grid-cols-2 gap-7">
+                <article data-phase="sumatera" class="timeline-card bg-white rounded-2xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
                     <div>
-                        <div class="bg-gradient-to-r from-midnight-900 to-ocean-700 p-6 sm:p-7 text-white">
-                            <div class="flex items-center justify-between gap-2 mb-2.5">
-                                <span class="px-3.5 py-1 rounded-full bg-coral-500 text-white text-xs font-extrabold">Desember 2025</span>
-                                <span class="text-xs font-semibold text-amber-300">2 Minggu • 8 Area/Desa</span>
+                        <div class="bg-bottle-800 p-6 text-white">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-white text-bottle-900 text-xs font-bold">Desember 2025</span>
+                                <span class="text-xs font-medium text-bottle-50">2 Minggu • 8 Area/Desa</span>
                             </div>
-                            <h3 class="font-serif text-2xl font-bold leading-snug">
+                            <h3 class="font-serif text-xl font-bold leading-snug">
                                 Tanggap Bencana Alam Sumatera Utara
                             </h3>
-                            <p class="text-xs text-slate-200 mt-1.5">
+                            <p class="text-xs text-bottle-50 mt-1">
                                 Kunjungan ke Sibolga, Desa Parsingkaman, serta Tapanuli Utara &amp; Tapanuli Selatan
                             </p>
                         </div>
-                        <div class="p-6 sm:p-7 space-y-4">
-                            <div class="bg-ivory p-4 rounded-2xl border border-slate-200/80 text-xs sm:text-sm text-slate-700">
-                                <strong class="text-ocean-700 block mb-1">8 Area yang Belum Terjamah Bantuan Pemerintah:</strong>
+                        <div class="p-6 space-y-4">
+                            <div class="bg-bottle-50 p-4 rounded-xl border border-bottle-100 text-xs sm:text-sm text-bottle-950/85">
+                                <strong class="text-bottle-900 block mb-1">8 Area yang Belum Terjamah Bantuan Pemerintah:</strong>
                                 Sibolga, Desa Parsingkaman, Adiankoting, Desa Mardame, Desa Lobupining, Desa Pengkolan, Desa Marsada, dan Desa Purbatua.
                             </div>
-                            <p class="text-sm text-slate-600 leading-relaxed">
+                            <p class="text-sm text-bottle-950/80 leading-relaxed">
                                 Bantuan yang diberikan meliputi sembako, pakaian baru, peralatan sehari-hari, pendidikan selama 2 hari di masing-masing wilayah bagi anak putus sekolah, serta pemeriksaan kesehatan dan pengobatan gratis oleh dokter dan perawat.
                             </p>
                         </div>
                     </div>
-                    <div class="px-6 py-4 bg-ivory border-t border-slate-200/70 flex items-center justify-between text-xs">
-                        <span class="font-bold text-emerald-700">✓ Terlaksana (Proposal Hal. 5, 7 &amp; 8)</span>
-                        <span class="font-bold text-ocean-700">SDG 3 &amp; SDG 4</span>
+                    <div class="px-6 py-3.5 bg-bottle-50 border-t border-bottle-100 flex items-center justify-between text-xs">
+                        <span class="font-bold text-bottle-800">✓ Terlaksana (Proposal Hal. 5, 7 &amp; 8)</span>
+                        <span class="font-bold text-bottle-700">SDG 3 &amp; SDG 4</span>
                     </div>
                 </article>
 
-                <!-- 2. Februari 2026 Tegal -->
-                <article data-phase="tegal" class="timeline-card bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-card flex flex-col justify-between">
+                <article data-phase="tegal" class="timeline-card bg-white rounded-2xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
                     <div>
-                        <div class="bg-gradient-to-r from-midnight-900 to-midnight-800 p-6 sm:p-7 text-white">
-                            <div class="flex items-center justify-between gap-2 mb-2.5">
-                                <span class="px-3.5 py-1 rounded-full bg-amber-500 text-midnight-950 text-xs font-extrabold">Februari 2026</span>
-                                <span class="text-xs font-semibold text-amber-300">Tanah Bergerak</span>
+                        <div class="bg-bottle-800 p-6 text-white">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-white text-bottle-900 text-xs font-bold">Februari 2026</span>
+                                <span class="text-xs font-medium text-bottle-50">Tanah Bergerak</span>
                             </div>
-                            <h3 class="font-serif text-2xl font-bold leading-snug">
+                            <h3 class="font-serif text-xl font-bold leading-snug">
                                 Tanggap Bencana Tanah Bergerak — Tegal, Jawa Tengah
                             </h3>
-                            <p class="text-xs text-slate-300 mt-1.5">
+                            <p class="text-xs text-bottle-50 mt-1">
                                 Desa Padasari dan Desa Padareka, Tegal, Jawa Tengah
                             </p>
                         </div>
-                        <div class="p-6 sm:p-7 space-y-4">
-                            <p class="text-sm text-slate-600 leading-relaxed">
+                        <div class="p-6 space-y-4">
+                            <p class="text-sm text-bottle-950/80 leading-relaxed">
                                 Tim Living by Grace — Yayasan Solenne Genta Indonesia hadir langsung di lokasi (termasuk posko Majelis Dzikir wa Rotibain “An-Nadzhoriyyah” / PT Bangun Jatra Indotama) bersama institusi pendidikan dan dukungan perusahaan.
                             </p>
-                            <p class="text-sm text-slate-600 leading-relaxed">
+                            <p class="text-sm text-bottle-950/80 leading-relaxed">
                                 Penyaluran bantuan berupa sembako, alat kesehatan, obat-obatan, pemeriksaan kesehatan oleh tenaga medis, serta pendidikan tambahan kepada anak-anak yang putus sekolah.
                             </p>
                         </div>
                     </div>
-                    <div class="px-6 py-4 bg-ivory border-t border-slate-200/70 flex items-center justify-between text-xs">
-                        <span class="font-bold text-emerald-700">✓ Terlaksana (Proposal Hal. 5 &amp; 6)</span>
-                        <span class="font-bold text-ocean-700">SDG 3 &amp; SDG 4</span>
+                    <div class="px-6 py-3.5 bg-bottle-50 border-t border-bottle-100 flex items-center justify-between text-xs">
+                        <span class="font-bold text-bottle-800">✓ Terlaksana (Proposal Hal. 5 &amp; 6)</span>
+                        <span class="font-bold text-bottle-700">SDG 3 &amp; SDG 4</span>
                     </div>
                 </article>
 
-                <!-- 3. November - Awal Desember 2026 Indonesia Timur -->
-                <article data-phase="timur" class="timeline-card bg-white rounded-3xl overflow-hidden border-2 border-ocean-600/35 shadow-card flex flex-col justify-between">
+                <article data-phase="timur" class="timeline-card bg-white rounded-2xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
                     <div>
-                        <div class="bg-gradient-to-r from-ocean-700 to-ocean-600 p-6 sm:p-7 text-white">
-                            <div class="flex items-center justify-between gap-2 mb-2.5">
-                                <span class="px-3.5 py-1 rounded-full bg-white text-ocean-700 text-xs font-extrabold">Nov – Awal Des 2026</span>
-                                <span class="text-xs font-semibold text-ocean-100">Rencana Lanjutan</span>
+                        <div class="bg-bottle-700 p-6 text-white">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-white text-bottle-900 text-xs font-bold">Nov – Awal Des 2026</span>
+                                <span class="text-xs font-medium text-bottle-50">Rencana Lanjutan</span>
                             </div>
-                            <h3 class="font-serif text-2xl font-bold leading-snug">
+                            <h3 class="font-serif text-xl font-bold leading-snug">
                                 Bantuan Berkelanjutan di Indonesia Bagian Timur
                             </h3>
-                            <p class="text-xs text-ocean-100 mt-1.5">
+                            <p class="text-xs text-bottle-50 mt-1">
                                 Perluasan pendampingan pendidikan, kesehatan &amp; relawan bervisi sama
                             </p>
                         </div>
-                        <div class="p-6 sm:p-7 space-y-3">
-                            <p class="text-sm text-slate-600 leading-relaxed">
+                        <div class="p-6 space-y-3">
+                            <p class="text-sm text-bottle-950/80 leading-relaxed">
                                 Pada November hingga awal Desember 2026, yayasan melanjutkan langkah dengan bantuan berkelanjutan di Indonesia bagian Timur, menghadirkan pendampingan kemanusiaan serta keterlibatan relawan yang memiliki visi sejalan.
                             </p>
                         </div>
                     </div>
-                    <div class="px-6 py-4 bg-ocean-50 border-t border-ocean-100 flex items-center justify-between text-xs">
-                        <span class="font-extrabold text-ocean-700">→ Roadmap 2026 (Proposal Hal. 2)</span>
-                        <a href="#kolaborasi-csr" class="font-bold text-coral-600 hover:underline">Dukung Misi →</a>
+                    <div class="px-6 py-3.5 bg-bottle-50 border-t border-bottle-100 flex items-center justify-between text-xs">
+                        <span class="font-bold text-bottle-800">→ Roadmap 2026 (Proposal Hal. 2)</span>
+                        <a href="#kolaborasi-csr" class="font-bold text-bottle-700 hover:underline">Dukung Misi →</a>
                     </div>
                 </article>
 
-                <!-- 4. Awal Desember 2026 / Semester Awal Tahun 2027 -->
-                <article data-phase="revitalisasi" class="timeline-card bg-white rounded-3xl overflow-hidden border-2 border-coral-500/35 shadow-card flex flex-col justify-between">
+                <article data-phase="revitalisasi" class="timeline-card bg-white rounded-2xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
                     <div>
-                        <div class="bg-gradient-to-r from-coral-600 to-coral-500 p-6 sm:p-7 text-white">
-                            <div class="flex items-center justify-between gap-2 mb-2.5">
-                                <span class="px-3.5 py-1 rounded-full bg-white text-coral-600 text-xs font-extrabold">Des 2026 / Awal 2027</span>
-                                <span class="text-xs font-semibold text-coral-100">Sekolah &amp; Fasilitas Kesehatan</span>
+                        <div class="bg-bottle-700 p-6 text-white">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-3.5 py-1 rounded-full bg-white text-bottle-900 text-xs font-bold">Des 2026 / Awal 2027</span>
+                                <span class="text-xs font-medium text-bottle-50">Sekolah &amp; Fasilitas Kesehatan</span>
                             </div>
-                            <h3 class="font-serif text-2xl font-bold leading-snug">
+                            <h3 class="font-serif text-xl font-bold leading-snug">
                                 Perbaikan Sekolah &amp; Upaya Fasilitas Kesehatan
                             </h3>
-                            <p class="text-xs text-coral-100 mt-1.5">
+                            <p class="text-xs text-bottle-50 mt-1">
                                 Dimulai awal Desember 2026 hingga Semester Awal Tahun 2027
                             </p>
                         </div>
-                        <div class="p-6 sm:p-7 space-y-3">
-                            <p class="text-sm text-slate-600 leading-relaxed">
+                        <div class="p-6 space-y-3">
+                            <p class="text-sm text-bottle-950/80 leading-relaxed">
                                 Melakukan perbaikan sekolah yang kurang layak dan mengupayakan fasilitas kesehatan beserta kehadiran berkelanjutan para relawan:
                             </p>
-                            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5">
+                            <ul class="text-xs sm:text-sm text-bottle-950/85 space-y-1.5">
                                 <li>• <strong>Bangunan:</strong> atap, dinding, lantai, pintu, dan jendela.</li>
                                 <li>• <strong>Sanitasi &amp; Perlengkapan:</strong> toilet, sarana air bersih, meja, kursi, papan tulis, buku, serta alat penunjang fasilitas kesehatan.</li>
                             </ul>
                         </div>
                     </div>
-                    <div class="px-6 py-4 bg-coral-50 border-t border-coral-100 flex items-center justify-between text-xs">
-                        <span class="font-extrabold text-coral-600">→ Roadmap 2026–2027 (Proposal Hal. 2 &amp; 9)</span>
-                        <a href="#kolaborasi-csr" class="font-bold text-ocean-700 hover:underline">Mitra CSR →</a>
+                    <div class="px-6 py-3.5 bg-bottle-50 border-t border-bottle-100 flex items-center justify-between text-xs">
+                        <span class="font-bold text-bottle-800">→ Roadmap 2026–2027 (Proposal Hal. 2 &amp; 9)</span>
+                        <a href="#kolaborasi-csr" class="font-bold text-bottle-700 hover:underline">Mitra CSR →</a>
                     </div>
                 </article>
             </div>
@@ -1007,60 +867,58 @@
     </section>
 
     <!-- ==================== 8. KOLABORASI CSR & SIMULATOR ==================== -->
-    <section id="kolaborasi-csr" class="relative z-10 py-20 lg:py-28 bg-sand/65 border-t border-slate-200/80">
+    <section id="kolaborasi-csr" class="relative z-10 py-20 lg:py-24 bg-bottle-50 border-t border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-14 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-ocean-600 text-white text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-12 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Kemitraan CSR &amp; Laporan Keberlanjutan
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Simulator &amp; Form Kolaborasi Program CSR
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
                     Sesuaikan bidang program, lokasi, penerima manfaat, bentuk kegiatan, keterlibatan relawan karyawan (<em>employee volunteering</em>), serta durasi kegiatan yang selaras dengan CSR perusahaan Anda.
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-ocean-600 to-coral-500 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
-            <div class="bg-white rounded-3xl border border-slate-200 shadow-editorial p-6 sm:p-10 lg:p-12 reveal-item">
+            <div class="bg-white rounded-2xl border border-bottle-100 shadow-editorial p-6 sm:p-10 reveal-item">
                 <div class="grid lg:grid-cols-12 gap-10">
-                    <!-- Form Kolaborasi -->
                     <div class="lg:col-span-7 space-y-5">
                         <form id="csr-form" class="space-y-5">
                             <div class="grid sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label for="companyName" class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-1.5">Nama Perusahaan / Mitra *</label>
-                                    <input type="text" id="companyName" required placeholder="Contoh: PT Maju Bersama Sejahtera" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-600/15 outline-none text-sm">
+                                    <label for="companyName" class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-1.5">Nama Perusahaan / Mitra *</label>
+                                    <input type="text" id="companyName" required placeholder="Contoh: PT Maju Bersama Sejahtera" class="w-full px-4 py-3 rounded-xl border border-bottle-100 focus:border-bottle-700 outline-none text-sm">
                                 </div>
                                 <div>
-                                    <label for="picName" class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-1.5">Nama PIC &amp; Divisi *</label>
-                                    <input type="text" id="picName" required placeholder="Contoh: Dimas Pratama (CSR & Sustainability)" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-600/15 outline-none text-sm">
+                                    <label for="picName" class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-1.5">Nama PIC &amp; Divisi *</label>
+                                    <input type="text" id="picName" required placeholder="Contoh: Dimas Pratama (CSR & Sustainability)" class="w-full px-4 py-3 rounded-xl border border-bottle-100 focus:border-bottle-700 outline-none text-sm">
                                 </div>
                             </div>
 
                             <div>
-                                <span class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-2">Bidang Fokus &amp; UN SDGs:</span>
+                                <span class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-2">Bidang Fokus &amp; UN SDGs:</span>
                                 <div class="grid sm:grid-cols-3 gap-3">
-                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-2xl border border-slate-200 hover:border-sdg4 bg-ivory">
-                                        <input type="checkbox" name="sdgChoice" value="Pendidikan (SDG 4)" checked class="w-4 h-4 accent-[#C5192D] rounded">
-                                        <span class="text-xs font-bold text-midnight-900">Pendidikan (SDG 4)</span>
+                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-xl border border-bottle-100 bg-bottle-50">
+                                        <input type="checkbox" name="sdgChoice" value="Pendidikan (SDG 4)" checked class="w-4 h-4 accent-[#18523E] rounded">
+                                        <span class="text-xs font-bold text-bottle-900">Pendidikan (SDG 4)</span>
                                     </label>
-                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-2xl border border-slate-200 hover:border-sdg3 bg-ivory">
-                                        <input type="checkbox" name="sdgChoice" value="Kesehatan (SDG 3)" checked class="w-4 h-4 accent-[#4C9F38] rounded">
-                                        <span class="text-xs font-bold text-midnight-900">Kesehatan (SDG 3)</span>
+                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-xl border border-bottle-100 bg-bottle-50">
+                                        <input type="checkbox" name="sdgChoice" value="Kesehatan (SDG 3)" checked class="w-4 h-4 accent-[#18523E] rounded">
+                                        <span class="text-xs font-bold text-bottle-900">Kesehatan (SDG 3)</span>
                                     </label>
-                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-2xl border border-slate-200 hover:border-sdg16 bg-ivory">
-                                        <input type="checkbox" name="sdgChoice" value="Moralitas & Hukum (SDG 16)" class="w-4 h-4 accent-[#00689D] rounded">
-                                        <span class="text-xs font-bold text-midnight-900">Hukum (SDG 16)</span>
+                                    <label class="cursor-pointer flex items-center gap-2.5 p-3.5 rounded-xl border border-bottle-100 bg-bottle-50">
+                                        <input type="checkbox" name="sdgChoice" value="Moralitas & Hukum (SDG 16)" class="w-4 h-4 accent-[#18523E] rounded">
+                                        <span class="text-xs font-bold text-bottle-900">Hukum (SDG 16)</span>
                                     </label>
                                 </div>
                             </div>
 
                             <div class="grid sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label for="programScheme" class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-1.5">Bentuk &amp; Skema Program</label>
-                                    <select id="programScheme" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 outline-none text-sm bg-white">
+                                    <label for="programScheme" class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-1.5">Bentuk &amp; Skema Program</label>
+                                    <select id="programScheme" class="w-full px-4 py-3 rounded-xl border border-bottle-100 focus:border-bottle-700 outline-none text-sm bg-white">
                                         <option value="Perbaikan Sekolah & Fasilitas Kesehatan (Des 2026 / Awal 2027)">Perbaikan Sekolah &amp; Fasilitas Kesehatan (Des 2026 / Awal 2027)</option>
                                         <option value="Bantuan Berkelanjutan Indonesia Timur (Nov–Des 2026)">Bantuan Berkelanjutan Indonesia Timur (Nov–Des 2026)</option>
                                         <option value="Pengobatan Gratis & Pemeriksaan Tenaga Medis">Pengobatan Gratis &amp; Pemeriksaan Tenaga Medis</option>
@@ -1069,8 +927,8 @@
                                     </select>
                                 </div>
                                 <div>
-                                    <label for="volunteeringOption" class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-1.5">Relawan Karyawan &amp; Durasi</label>
-                                    <select id="volunteeringOption" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 outline-none text-sm bg-white">
+                                    <label for="volunteeringOption" class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-1.5">Relawan Karyawan &amp; Durasi</label>
+                                    <select id="volunteeringOption" class="w-full px-4 py-3 rounded-xl border border-bottle-100 focus:border-bottle-700 outline-none text-sm bg-white">
                                         <option value="Employee Volunteering Bersama + Program Berkelanjutan">Employee Volunteering Bersama + Program Berkelanjutan</option>
                                         <option value="Keterlibatan Relawan Karyawan + Kegiatan Satu Kali">Keterlibatan Relawan Karyawan + Kegiatan Satu Kali</option>
                                         <option value="Dukungan Program + Publikasi & Laporan CSR">Dukungan Program + Publikasi &amp; Laporan CSR</option>
@@ -1079,15 +937,15 @@
                             </div>
 
                             <div>
-                                <label for="targetLocation" class="block text-xs font-extrabold text-midnight-900 uppercase tracking-wide mb-1.5">Lokasi Prioritas &amp; Target Penerima Manfaat</label>
-                                <textarea id="targetLocation" rows="2" placeholder="Contoh: Wilayah operasional perusahaan, Indonesia Timur, atau sekolah & fasilitas kesehatan binaan..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-600/15 outline-none text-sm"></textarea>
+                                <label for="targetLocation" class="block text-xs font-bold text-bottle-900 uppercase tracking-wide mb-1.5">Lokasi Prioritas &amp; Target Penerima Manfaat</label>
+                                <textarea id="targetLocation" rows="2" placeholder="Contoh: Wilayah operasional perusahaan, Indonesia Timur, atau sekolah & fasilitas kesehatan binaan..." class="w-full px-4 py-3 rounded-xl border border-bottle-100 focus:border-bottle-700 outline-none text-sm"></textarea>
                             </div>
 
                             <div class="flex flex-wrap gap-3 pt-1">
-                                <button type="submit" class="px-6 py-3.5 rounded-full bg-ocean-600 hover:bg-ocean-700 text-white font-bold text-sm shadow-md transition-all">
+                                <button type="submit" class="px-6 py-3.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white font-semibold text-sm transition-colors">
                                     Perbarui Ringkasan
                                 </button>
-                                <button type="button" onclick="copyCsrDraft()" class="px-6 py-3.5 rounded-full bg-coral-500 hover:bg-coral-600 text-white font-bold text-sm shadow-md transition-all inline-flex items-center gap-2">
+                                <button type="button" onclick="copyCsrDraft()" class="px-6 py-3.5 rounded-full bg-bottle-900 hover:bg-bottle-950 text-white font-semibold text-sm transition-colors inline-flex items-center gap-2">
                                     <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
                                     <span>Salin Ringkasan CSR</span>
                                 </button>
@@ -1095,166 +953,154 @@
                         </form>
                     </div>
 
-                    <!-- Pratinjau Ringkasan Siap Salin -->
-                    <div class="lg:col-span-5 flex flex-col justify-between bg-ivory border border-slate-200 rounded-2xl p-6 sm:p-8">
+                    <div class="lg:col-span-5 flex flex-col justify-between bg-bottle-50 border border-bottle-100 rounded-xl p-6 sm:p-8">
                         <div>
-                            <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
-                                <span class="text-xs font-extrabold uppercase tracking-wider text-midnight-900">Pratinjau Ringkasan CSR</span>
-                                <span class="px-2.5 py-1 rounded-full bg-ocean-50 text-ocean-700 text-[11px] font-bold">Siap Disalin</span>
+                            <div class="flex items-center justify-between border-b border-bottle-100 pb-4 mb-5">
+                                <span class="text-xs font-bold uppercase tracking-wider text-bottle-900">Pratinjau Ringkasan CSR</span>
+                                <span class="px-2.5 py-1 rounded-full bg-white border border-bottle-100 text-bottle-800 text-[11px] font-semibold">Siap Disalin</span>
                             </div>
-                            <div class="space-y-3 text-sm text-slate-700 leading-relaxed">
-                                <p class="font-bold text-midnight-900">Yth. Solenne Genta Indonesia Foundation (Living by Grace),</p>
+                            <div class="space-y-3 text-sm text-bottle-950/85 leading-relaxed">
+                                <p class="font-bold text-bottle-900">Yth. Solenne Genta Indonesia Foundation (Living by Grace),</p>
                                 <p>
-                                    Dari <span id="prev-company" class="font-bold text-ocean-700">[Nama Perusahaan / Mitra]</span>, kami ingin mendiskusikan kolaborasi program:
+                                    Dari <span id="prev-company" class="font-bold text-bottle-700">[Nama Perusahaan / Mitra]</span>, kami ingin mendiskusikan kolaborasi program:
                                 </p>
-                                <ul class="bg-white p-4 rounded-2xl border border-slate-200/80 space-y-2.5 text-xs">
-                                    <li><strong>• Fokus &amp; SDGs:</strong> <span id="prev-sdgs" class="text-midnight-900 font-semibold">Pendidikan (SDG 4), Kesehatan (SDG 3)</span></li>
-                                    <li><strong>• Skema Program:</strong> <span id="prev-scheme" class="text-midnight-900 font-semibold">Perbaikan Sekolah &amp; Fasilitas Kesehatan (Des 2026 / Awal 2027)</span></li>
-                                    <li><strong>• Relawan &amp; Durasi:</strong> <span id="prev-volunteer" class="text-midnight-900 font-semibold">Employee Volunteering Bersama + Program Berkelanjutan</span></li>
-                                    <li><strong>• Lokasi &amp; Catatan:</strong> <span id="prev-notes" class="text-slate-600">Sesuai diskusi dan penjajakan kebutuhan lapangan</span></li>
+                                <ul class="bg-white p-4 rounded-xl border border-bottle-100 space-y-2.5 text-xs">
+                                    <li><strong>• Fokus &amp; SDGs:</strong> <span id="prev-sdgs" class="text-bottle-900 font-semibold">Pendidikan (SDG 4), Kesehatan (SDG 3)</span></li>
+                                    <li><strong>• Skema Program:</strong> <span id="prev-scheme" class="text-bottle-900 font-semibold">Perbaikan Sekolah &amp; Fasilitas Kesehatan (Des 2026 / Awal 2027)</span></li>
+                                    <li><strong>• Relawan &amp; Durasi:</strong> <span id="prev-volunteer" class="text-bottle-900 font-semibold">Employee Volunteering Bersama + Program Berkelanjutan</span></li>
+                                    <li><strong>• Lokasi &amp; Catatan:</strong> <span id="prev-notes" class="text-bottle-950/75">Sesuai diskusi dan penjajakan kebutuhan lapangan</span></li>
                                 </ul>
-                                <p class="text-xs text-slate-500 pt-1">
+                                <p class="text-xs text-bottle-950/70 pt-1">
                                     Mencakup rencana kerja disepakati bersama, dokumentasi foto/video tiap tahap, laporan akhir capaian &amp; penerima manfaat, serta materi publikasi laporan CSR/keberlanjutan.
                                 </p>
                             </div>
                         </div>
 
-                        <div id="form-feedback" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs leading-relaxed"></div>
+                        <div id="form-feedback" class="hidden mt-5 p-4 rounded-xl bg-white border border-bottle-700 text-bottle-900 text-xs leading-relaxed"></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== 9. LEGALITAS KEMENKUMHAM RI 2026 & SUSUNAN ORGAN ==================== -->
-    <section id="legalitas" class="relative z-10 py-20 lg:py-28 bg-white/80 backdrop-blur-[2px] border-t border-slate-200/70">
+    <!-- ==================== 9. LEGALITAS & SUSUNAN ORGAN ==================== -->
+    <section id="legalitas" class="relative z-10 py-20 lg:py-24 bg-white border-t border-bottle-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Judul Besar Rata Tengah -->
-            <div class="max-w-3xl mx-auto text-center mb-16 reveal-item">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-extrabold uppercase tracking-widest mb-3">
+            <div class="max-w-3xl mx-auto text-center mb-14 reveal-item">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-bottle-50 text-bottle-800 border border-bottle-100 text-xs font-bold uppercase tracking-wider mb-3">
                     Legalitas &amp; Organ Yayasan Resmi
                 </span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-midnight-900 leading-tight text-center mx-auto">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Badan Hukum &amp; Susunan Organ Yayasan
                 </h2>
-                <p class="text-slate-600 mt-4 text-base sm:text-lg text-center">
-                    Disahkan secara resmi berdasarkan Keputusan Menteri Hukum Republik Indonesia Tahun 2026 serta dikelola dengan tata kelola yang transparan.
+                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
+                    Disahkan secara resmi berdasarkan SK Pengesahan Tahun 2026 serta dikelola dengan tata kelola yang transparan.
                 </p>
-                <div class="w-20 h-1.5 bg-gradient-to-r from-ocean-600 to-emerald-500 rounded-full mx-auto mt-5"></div>
+                <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
             <div class="grid lg:grid-cols-12 gap-8 items-stretch reveal-item">
-                <!-- Legalitas Resmi -->
-                <div class="lg:col-span-6 bg-ivory border border-slate-200/90 rounded-3xl p-8 shadow-card flex flex-col justify-between">
+                <!-- Legalitas Resmi (Tanpa Daftar Yayasan & Kekayaan Awal, Label SK Pengesahan) -->
+                <div class="lg:col-span-6 bg-bottle-50 border border-bottle-100 rounded-2xl p-8 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center gap-3.5 mb-6">
-                            <div class="w-12 h-12 rounded-2xl bg-ocean-600 text-white flex items-center justify-center shrink-0">
+                            <div class="w-11 h-11 rounded-xl bg-bottle-700 text-white flex items-center justify-center shrink-0">
                                 <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
                                 </svg>
                             </div>
                             <div>
-                                <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-700">Keputusan Menteri Hukum RI</span>
-                                <h3 class="font-serif text-xl font-bold text-midnight-900">Data Legalitas &amp; Kekayaan Awal</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-bottle-700">SK Pengesahan Resmi</span>
+                                <h3 class="font-serif text-lg font-bold text-bottle-900">Data Legalitas Yayasan</h3>
                             </div>
                         </div>
 
-                        <dl class="divide-y divide-slate-200 text-sm">
+                        <dl class="divide-y divide-bottle-100 text-sm">
                             <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">Nama Yayasan</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 font-bold text-midnight-900">
+                                <dt class="font-semibold text-bottle-700">Nama Yayasan</dt>
+                                <dd class="mt-1 sm:mt-0 sm:col-span-2 font-bold text-bottle-900">
                                     Solenne Genta Indonesia
-                                    <span class="block text-xs font-medium text-ocean-700">(Living by Grace Community)</span>
+                                    <span class="block text-xs font-medium text-bottle-700">(Living by Grace Community)</span>
                                 </dd>
                             </div>
                             <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">Akta Pendirian</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 text-slate-700">
-                                    Akta Notaris <strong class="text-midnight-900">No. 32</strong> tanggal <strong class="text-midnight-900">25 September 2026</strong> oleh Notaris <strong class="text-midnight-900">Rayanda Akbar, M.Kn.</strong>
+                                <dt class="font-semibold text-bottle-700">Akta Pendirian</dt>
+                                <dd class="mt-1 sm:mt-0 sm:col-span-2 text-bottle-950/85">
+                                    Akta Notaris <strong class="text-bottle-900">No. 32</strong> tanggal <strong class="text-bottle-900">25 September 2026</strong> oleh Notaris <strong class="text-bottle-900">Rayanda Akbar, M.Kn.</strong>
                                 </dd>
                             </div>
                             <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">SK Menteri Hukum RI</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 text-slate-700">
-                                    Nomor <strong class="text-midnight-900">AHU-0020558.AH.01.04.Tahun 2026</strong> tanggal <strong class="text-midnight-900">30 September 2026</strong>
+                                <dt class="font-semibold text-bottle-700">SK Pengesahan</dt>
+                                <dd class="mt-1 sm:mt-0 sm:col-span-2 text-bottle-950/85">
+                                    Nomor <strong class="text-bottle-900">AHU-0020558.AH.01.04.Tahun 2026</strong> tanggal <strong class="text-bottle-900">30 September 2026</strong>
                                 </dd>
                             </div>
                             <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">Daftar Yayasan</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 text-slate-700">
-                                    Nomor <strong class="text-midnight-900">AHU-0035073.AH.01.12.Tahun 2026</strong> tanggal 30 September 2026
-                                </dd>
-                            </div>
-                            <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">Kedudukan</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 font-semibold text-midnight-900">Jakarta Barat, Indonesia</dd>
-                            </div>
-                            <div class="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                                <dt class="font-semibold text-slate-500">Kekayaan Awal</dt>
-                                <dd class="mt-1 sm:mt-0 sm:col-span-2 font-bold text-emerald-700">Rp 150.000.000</dd>
+                                <dt class="font-semibold text-bottle-700">Kedudukan</dt>
+                                <dd class="mt-1 sm:mt-0 sm:col-span-2 font-semibold text-bottle-900">Jakarta Barat, Indonesia</dd>
                             </div>
                         </dl>
                     </div>
 
-                    <div class="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-600 bg-white px-4 py-3 rounded-2xl">
+                    <div class="mt-6 pt-4 border-t border-bottle-100 text-xs text-bottle-950/80 bg-white px-4 py-3 rounded-xl">
                         <strong>Bidang Kegiatan:</strong> Pendidikan, kesehatan, sosial, kemanusiaan, keagamaan, dan pengembangan moralitas serta pendampingan hukum.
                     </div>
                 </div>
 
-                <!-- Susunan Organ Yayasan (Tanpa NIK/KTP) -->
-                <div class="lg:col-span-6 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-card flex flex-col justify-between">
+                <!-- Susunan Organ Yayasan -->
+                <div class="lg:col-span-6 bg-white border border-bottle-100 rounded-2xl p-8 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center gap-3.5 mb-6">
-                            <div class="w-12 h-12 rounded-2xl bg-coral-50 text-coral-600 flex items-center justify-center shrink-0">
+                            <div class="w-11 h-11 rounded-xl bg-bottle-700 text-white flex items-center justify-center shrink-0">
                                 <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
                                 </svg>
                             </div>
                             <div>
-                                <span class="text-xs font-extrabold uppercase tracking-wider text-coral-600">Lampiran SK Kemenkumham RI</span>
-                                <h3 class="font-serif text-xl font-bold text-midnight-900">Pendiri &amp; Susunan Organ Yayasan</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-bottle-700">Lampiran SK Pengesahan</span>
+                                <h3 class="font-serif text-lg font-bold text-bottle-900">Pendiri &amp; Susunan Organ Yayasan</h3>
                             </div>
                         </div>
 
                         <div class="space-y-3">
-                            <div class="p-4 rounded-2xl bg-midnight-900 text-white flex items-center justify-between gap-3">
+                            <div class="p-4 rounded-xl bg-bottle-900 text-white flex items-center justify-between gap-3">
                                 <div>
-                                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-amber-300">Pendiri &amp; Organ Pembina</span>
-                                    <p class="font-serif text-lg font-bold mt-0.5">Victoria Regine Liando</p>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-100">Pendiri &amp; Organ Pembina</span>
+                                    <p class="font-serif text-base font-bold mt-0.5">Victoria Regine Liando</p>
                                 </div>
-                                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-bold shrink-0">Ketua Pembina</span>
+                                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-semibold shrink-0">Ketua Pembina</span>
                             </div>
 
-                            <div class="p-4 rounded-2xl bg-ivory border border-slate-200/80 flex items-center justify-between gap-3">
+                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
                                 <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-ocean-700">Organ Pengurus</span>
-                                    <p class="font-bold text-midnight-900 text-base mt-0.5">Andre Kiemas</p>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengurus</span>
+                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Andre Kiemas</p>
                                 </div>
-                                <span class="px-3 py-1 rounded-full bg-coral-100 text-coral-600 text-xs font-extrabold shrink-0">Ketua</span>
+                                <span class="px-3 py-1 rounded-full bg-bottle-700 text-white text-xs font-semibold shrink-0">Ketua</span>
                             </div>
 
-                            <div class="p-4 rounded-2xl bg-ivory border border-slate-200/80 flex items-center justify-between gap-3">
+                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
                                 <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-ocean-700">Organ Pengurus</span>
-                                    <p class="font-bold text-midnight-900 text-base mt-0.5">Andreas Kurniawan</p>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengurus</span>
+                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Andreas Kurniawan</p>
                                 </div>
-                                <span class="px-3 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-bold shrink-0">Sekretaris</span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-bottle-100 text-bottle-900 text-xs font-semibold shrink-0">Sekretaris</span>
                             </div>
 
-                            <div class="p-4 rounded-2xl bg-ivory border border-slate-200/80 flex items-center justify-between gap-3">
+                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
                                 <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-ocean-700">Organ Pengurus</span>
-                                    <p class="font-bold text-midnight-900 text-base mt-0.5">Jelita Damai Sofia Lorenza Sihite</p>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengurus</span>
+                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Jelita Damai Sofia Lorenza Sihite</p>
                                 </div>
-                                <span class="px-3 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-bold shrink-0">Bendahara</span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-bottle-100 text-bottle-900 text-xs font-semibold shrink-0">Bendahara</span>
                             </div>
 
-                            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-between gap-3">
+                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
                                 <div>
-                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Organ Pengawas</span>
-                                    <p class="font-bold text-midnight-900 text-base mt-0.5">Yosua Reinaldo Budihardjo</p>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengawas</span>
+                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Yosua Reinaldo Budihardjo</p>
                                 </div>
-                                <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-bold shrink-0">Ketua Pengawas</span>
+                                <span class="px-3 py-1 rounded-full bg-bottle-800 text-white text-xs font-semibold shrink-0">Ketua Pengawas</span>
                             </div>
                         </div>
                     </div>
@@ -1264,70 +1110,61 @@
     </section>
 
     <!-- ==================== 10. FOOTER ==================== -->
-    <footer class="relative z-10 bg-midnight-950 text-slate-300 pt-16 pb-10 border-t border-white/10">
+    <footer class="relative z-10 bg-bottle-950 text-bottle-50 pt-14 pb-10 border-t border-bottle-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-                <!-- Logo & Identitas Footer -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-bottle-800">
                 <div class="lg:col-span-5 space-y-4">
-                    <div class="inline-flex items-center gap-3 bg-white/95 text-midnight-900 px-4 py-2.5 rounded-2xl" data-logo-slot="footer">
-                        <svg viewBox="0 0 130 92" class="w-10 h-8 shrink-0" role="img" aria-label="Logo Living by Grace">
-                            <circle cx="46" cy="29" r="9.5" fill="#0F6D9E" />
-                            <circle cx="86" cy="11" r="9.5" fill="#0F6D9E" />
-                            <path d="M15 28 C15 51, 56 51, 61 31 C66 15, 104 15, 106 34" fill="none" stroke="#0F6D9E" stroke-width="8.5" stroke-linecap="butt" />
-                            <text x="65" y="66" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2">LIVING BY</text>
-                            <text x="65" y="85" text-anchor="middle" fill="#0F6D9E" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="600" letter-spacing="3.2">GRACE</text>
-                        </svg>
+                    <div class="inline-flex items-center gap-3 bg-white text-bottle-900 px-3.5 py-2 rounded-xl" data-logo-slot="footer">
+                        <img src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia" class="w-9 h-9 object-contain shrink-0">
                         <div>
-                            <span class="font-serif text-sm font-bold text-midnight-900 block leading-tight">Solenne Genta Indonesia</span>
-                            <span class="text-[10px] font-extrabold uppercase tracking-wider text-ocean-600">Foundation • Living by Grace</span>
+                            <span class="font-serif text-sm font-bold text-bottle-900 block leading-tight">Solenne Genta Indonesia</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-bottle-700">Gerakan Seribu Cinta • Living by Grace</span>
                         </div>
                     </div>
-                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                    <p class="text-sm text-bottle-100/85 leading-relaxed max-w-md">
                         Perubahan besar dimulai dari langkah yang dikerjakan bersama. Setiap ruang kelas yang diperbaiki dan setiap warga yang mendapat layanan kesehatan adalah investasi bagi masa depan Indonesia.
                     </p>
-                    <p class="text-xs text-slate-400">
-                        <strong class="text-white">Kedudukan:</strong> Jakarta Barat, Indonesia • <strong class="text-white">SK:</strong> AHU-0020558.AH.01.04.Tahun 2026
+                    <p class="text-xs text-bottle-100/80">
+                        <strong class="text-white">Kedudukan:</strong> Jakarta Barat, Indonesia • <strong class="text-white">SK Pengesahan:</strong> AHU-0020558.AH.01.04.Tahun 2026
                     </p>
                 </div>
 
-                <!-- Navigasi -->
                 <div class="lg:col-span-3 space-y-3">
-                    <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Navigasi Cepat</h4>
-                    <ul class="space-y-2 text-sm text-slate-400">
-                        <li><a href="#tentang" class="hover:text-amber-300 transition-colors">Tentang Kami, Visi &amp; Misi</a></li>
-                        <li><a href="#pilar" class="hover:text-amber-300 transition-colors">Tiga Pilar Utama</a></li>
-                        <li><a href="#sdgs" class="hover:text-amber-300 transition-colors">UN SDGs (3, 4 &amp; 16)</a></li>
-                        <li><a href="#galeri-dokumentasi" class="hover:text-amber-300 transition-colors">Galeri Foto Proposal</a></li>
-                        <li><a href="#rekam-jejak" class="hover:text-amber-300 transition-colors">Rekam Jejak &amp; Roadmap</a></li>
-                        <li><a href="#kolaborasi-csr" class="hover:text-amber-300 transition-colors">Simulator Kolaborasi CSR</a></li>
-                        <li><a href="#legalitas" class="hover:text-amber-300 transition-colors">Legalitas &amp; Susunan Organ</a></li>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Navigasi Cepat</h4>
+                    <ul class="space-y-2 text-sm text-bottle-100/80">
+                        <li><a href="#tentang" class="hover:text-white transition-colors">Tentang Kami, Visi &amp; Misi</a></li>
+                        <li><a href="#pilar" class="hover:text-white transition-colors">Tiga Pilar Utama</a></li>
+                        <li><a href="#sdgs" class="hover:text-white transition-colors">UN SDGs (3, 4 &amp; 16)</a></li>
+                        <li><a href="#galeri-dokumentasi" class="hover:text-white transition-colors">Galeri Foto &amp; Video</a></li>
+                        <li><a href="#rekam-jejak" class="hover:text-white transition-colors">Rekam Jejak &amp; Roadmap</a></li>
+                        <li><a href="#kolaborasi-csr" class="hover:text-white transition-colors">Simulator Kolaborasi CSR</a></li>
+                        <li><a href="#legalitas" class="hover:text-white transition-colors">Legalitas &amp; Susunan Organ</a></li>
                     </ul>
                 </div>
 
-                <!-- UN SDGs -->
                 <div class="lg:col-span-4 space-y-4">
-                    <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Keselarasan UN SDGs</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Keselarasan UN SDGs</h4>
                     <div class="flex flex-wrap gap-2">
-                        <a href="https://sdgs.un.org/goals/goal3" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-sdg3 text-white text-xs font-bold hover:opacity-90">
+                        <a href="https://sdgs.un.org/goals/goal3" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-bottle-700 text-white text-xs font-semibold hover:bg-bottle-800">
                             Goal 3 • Kehidupan Sehat
                         </a>
-                        <a href="https://sdgs.un.org/goals/goal4" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-sdg4 text-white text-xs font-bold hover:opacity-90">
+                        <a href="https://sdgs.un.org/goals/goal4" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-bottle-700 text-white text-xs font-semibold hover:bg-bottle-800">
                             Goal 4 • Pendidikan Berkualitas
                         </a>
-                        <a href="https://sdgs.un.org/goals/goal16" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-sdg16 text-white text-xs font-bold hover:opacity-90">
+                        <a href="https://sdgs.un.org/goals/goal16" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-bottle-700 text-white text-xs font-semibold hover:bg-bottle-800">
                             Goal 16 • Keadilan &amp; Kelembagaan
                         </a>
                     </div>
-                    <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-300 hover:underline">
+                    <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-white hover:underline">
                         <span>Portal Resmi sdgs.un.org/goals</span>
                         <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                     </a>
                 </div>
             </div>
 
-            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-bottle-100/70">
                 <p>© 2026 Solenne Genta Indonesia Foundation (Living by Grace Community). Seluruh hak cipta dilindungi.</p>
-                <p class="font-semibold text-slate-400">Education • Wellness • Legal Provider</p>
+                <p class="font-semibold text-bottle-100">Education • Wellness • Legal Provider</p>
             </div>
         </div>
     </footer>
@@ -1357,7 +1194,7 @@
             link.addEventListener('click', closeMobileMenu);
         });
 
-        // Sorotan aktif otomatis untuk kapsul navigasi desktop saat menggulir
+        // Sorotan aktif kapsul navigasi desktop
         const navPills = document.querySelectorAll('.nav-pill');
         const navTargets = Array.from(navPills)
             .map(pill => document.querySelector(pill.getAttribute('href')))
@@ -1374,10 +1211,7 @@
             navPills.forEach(pill => {
                 const isActive = pill.getAttribute('href') === currentId;
                 pill.classList.toggle('bg-white', isActive);
-                pill.classList.toggle('text-ocean-700', isActive);
-                pill.classList.toggle('shadow-xs', isActive);
-                pill.classList.toggle('ring-1', isActive);
-                pill.classList.toggle('ring-ocean-600/20', isActive);
+                pill.classList.toggle('text-bottle-700', isActive);
             });
         }
         window.addEventListener('scroll', updateActiveNavPill, { passive: true });
@@ -1388,7 +1222,7 @@
             const counters = document.querySelectorAll('.stat-counter');
             counters.forEach(counter => {
                 const target = parseInt(counter.getAttribute('data-target'), 10);
-                const duration = 1300;
+                const duration = 1000;
                 const start = performance.now();
 
                 function tick(now) {
@@ -1415,24 +1249,11 @@
 
         document.querySelectorAll('.reveal-item').forEach(el => revealObserver.observe(el));
 
-        // 4. Efek 3D Tilt pada 3 Pilar Utama
-        document.querySelectorAll('.pillar-card').forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const r = card.getBoundingClientRect();
-                const rx = ((e.clientY - r.top - r.height / 2) / (r.height / 2)) * -6;
-                const ry = ((e.clientX - r.left - r.width / 2) / (r.width / 2)) * 6;
-                card.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-6px)`;
-            });
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
-            });
-        });
-
-        // 5. Modal Detail 3 Pilar
+        // 4. Modal Detail 3 Pilar
         const pillarData = {
             pendidikan: {
                 badge: 'Pilar Pendidikan • SDG 4',
-                badgeClass: 'bg-coral-100 text-coral-600',
+                badgeClass: 'bg-bottle-50 border border-bottle-100 text-bottle-800',
                 title: 'Pendidikan Tambahan & Perbaikan Sarana Sekolah',
                 desc: 'Membuka kesempatan belajar yang setara melalui pendidikan tambahan di luar jam sekolah bagi anak dan remaja di lokasi bencana serta perbaikan ruang kelas dan perlengkapan belajar.',
                 target: 'Anak dan remaja putus sekolah/terdampak bencana, siswa, guru, serta sekolah yang kurang layak.',
@@ -1445,7 +1266,7 @@
             },
             kesehatan: {
                 badge: 'Pilar Kesehatan • SDG 3',
-                badgeClass: 'bg-emerald-100 text-emerald-700',
+                badgeClass: 'bg-bottle-50 border border-bottle-100 text-bottle-800',
                 title: 'Pengobatan Gratis, Obat-obatan & Fasilitas Kesehatan',
                 desc: 'Menghadirkan layanan dan fasilitas kesehatan yang layak bagi masyarakat melalui pemeriksaan medis, pengobatan gratis, distribusi logistik medis, serta perbaikan sarana kesehatan.',
                 target: 'Masyarakat terdampak bencana dan warga di wilayah yang belum memiliki akses layanan kesehatan memadai.',
@@ -1458,7 +1279,7 @@
             },
             hukum: {
                 badge: 'Pilar Moralitas & Hukum • SDG 16',
-                badgeClass: 'bg-ocean-100 text-ocean-700',
+                badgeClass: 'bg-bottle-50 border border-bottle-100 text-bottle-800',
                 title: 'Pengembangan Moralitas & Pendampingan Hukum',
                 desc: 'Menumbuhkan karakter, etika, dan kesadaran hukum di masyarakat, serta membantu masyarakat yang membutuhkan bantuan hukum namun tidak memiliki ruang strategi dan kesempatan untuk dibela.',
                 target: 'Masyarakat umum, keluarga, anak/remaja, dan warga kurang mampu yang membutuhkan pendampingan hukum.',
@@ -1477,14 +1298,14 @@
             const modal = document.getElementById('pillar-modal');
             const badge = document.getElementById('modal-badge');
             badge.textContent = d.badge;
-            badge.className = `inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3 ${d.badgeClass}`;
+            badge.className = `inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3 ${d.badgeClass}`;
             document.getElementById('modal-title').textContent = d.title;
             document.getElementById('modal-desc').textContent = d.desc;
             document.getElementById('modal-target').textContent = d.target;
             document.getElementById('modal-sdg').textContent = d.sdg;
             document.getElementById('modal-methods').innerHTML = d.methods.map(m => `
                 <li class="flex items-start gap-2.5">
-                    <span class="w-2 h-2 rounded-full bg-ocean-600 mt-2 shrink-0"></span>
+                    <span class="w-2 h-2 rounded-full bg-bottle-700 mt-2 shrink-0"></span>
                     <span>${m}</span>
                 </li>
             `).join('');
@@ -1502,237 +1323,92 @@
             if (e.target.id === 'pillar-modal') closePillarModal();
         });
 
-        // 6. Tab Interaktif UN SDGs (3, 4 & 16)
+        // 5. Tab Interaktif UN SDGs (3, 4 & 16)
         function selectSdg(key) {
-            const map = {
-                sdg3:  { el: document.getElementById('tab-sdg3'),  bg: 'bg-[#4C9F38]', border: 'border-sdg3',  num: 'text-sdg3',  badge: 'bg-emerald-100 text-sdg3' },
-                sdg4:  { el: document.getElementById('tab-sdg4'),  bg: 'bg-[#C5192D]', border: 'border-sdg4',  num: 'text-sdg4',  badge: 'bg-red-100 text-sdg4' },
-                sdg16: { el: document.getElementById('tab-sdg16'), bg: 'bg-[#00689D]', border: 'border-sdg16', num: 'text-sdg16', badge: 'bg-sky-100 text-sdg16' }
-            };
-            Object.keys(map).forEach(k => {
-                const item = map[k];
+            const keys = ['sdg3', 'sdg4', 'sdg16'];
+            keys.forEach(k => {
+                const tab = document.getElementById('tab-' + k);
                 const panel = document.getElementById('panel-' + k);
-                const nSpan = item.el.querySelector('span.font-serif');
-                const bSpan = item.el.querySelector('span.uppercase');
-                const pSub = item.el.querySelector('p');
+                const nSpan = tab.querySelector('span.font-serif');
+                const bSpan = tab.querySelector('span.uppercase');
+                const pSub = tab.querySelector('p');
                 if (k === key) {
-                    item.el.className = `sdg-tab text-left rounded-3xl p-6 sm:p-7 transition-all border-2 ${item.border} ${item.bg} text-white shadow-xl`;
-                    nSpan.className = 'font-serif text-4xl sm:text-5xl font-bold leading-none text-white';
-                    bSpan.className = 'px-3 py-1 rounded-full bg-black/20 text-[11px] font-extrabold uppercase tracking-wider text-white';
-                    pSub.className = 'text-xs text-white/90 mt-1 font-medium';
+                    tab.className = 'sdg-tab text-left rounded-2xl p-6 transition-all border-2 border-bottle-700 bg-bottle-700 text-white shadow-card';
+                    nSpan.className = 'font-serif text-3xl sm:text-4xl font-bold leading-none text-white';
+                    bSpan.className = 'px-3 py-1 rounded-full bg-white/15 text-[11px] font-bold uppercase tracking-wider text-white';
+                    pSub.className = 'text-xs text-bottle-50 mt-1';
                     panel.classList.remove('hidden');
                 } else {
-                    item.el.className = `sdg-tab text-left rounded-3xl p-6 sm:p-7 transition-all border-2 border-slate-200 bg-white hover:border-slate-300 text-midnight-900 shadow-card`;
-                    nSpan.className = `font-serif text-4xl sm:text-5xl font-bold leading-none ${item.num}`;
-                    bSpan.className = `px-3 py-1 rounded-full ${item.badge} text-[11px] font-extrabold uppercase tracking-wider`;
-                    pSub.className = 'text-xs text-slate-600 mt-1 font-medium';
+                    tab.className = 'sdg-tab text-left rounded-2xl p-6 transition-all border-2 border-bottle-100 bg-white hover:border-bottle-700 text-bottle-900 shadow-card';
+                    nSpan.className = 'font-serif text-3xl sm:text-4xl font-bold leading-none text-bottle-700';
+                    bSpan.className = 'px-3 py-1 rounded-full bg-bottle-50 text-bottle-800 text-[11px] font-bold uppercase tracking-wider';
+                    pSub.className = 'text-xs text-bottle-950/75 mt-1';
                     panel.classList.add('hidden');
                 }
             });
         }
 
-        // 7. Galeri Dokumentasi dari Proposal (Halaman 4–8) + Canvas Renderer + Filter + Lightbox
-        const galleryItems = [
-            {
-                id: 'doc-h4-kelas',
-                page: 'Proposal Hal. 4',
-                date: '2025–2026',
-                location: 'Pendidikan Tambahan & Pendampingan Anak',
-                title: 'Pendampingan Belajar & Permainan Edukatif Anak',
-                desc: 'Dokumentasi kegiatan belajar dan pendampingan anak bersama relawan di ruang komunal, menanamkan semangat belajar, moralitas, dan keceriaan.',
-                categories: ['pendidikan', 'sumatera'],
-                scene: 'learning'
-            },
-            {
-                id: 'doc-h4-kecamatan',
-                page: 'Proposal Hal. 4',
-                date: 'Desember 2025',
-                location: 'Kecamatan Purbatua & Desa Sitompul, Sumatera Utara',
-                title: 'Koordinasi Wilayah & Penyaluran Bantuan Desa',
-                desc: 'Tim Living by Grace — Yayasan Solenne Genta Indonesia bersama aparat kecamatan/desa dan warga setempat dalam kegiatan bantuan kemanusiaan.',
-                categories: ['sumatera', 'bantuan'],
-                scene: 'community'
-            },
-            {
-                id: 'doc-h4-medis',
-                page: 'Proposal Hal. 4',
-                date: '2025–2026',
-                location: 'Layanan Pemeriksaan Kesehatan & Obat Gratis',
-                title: 'Pemeriksaan Medis, Obat-obatan & Alat Kesehatan',
-                desc: 'Tenaga medis dan relawan melakukan pengecekan tensi/gula darah, menata paket obat-obatan serta vitamin, dan memberikan layanan kesehatan langsung kepada warga.',
-                categories: ['kesehatan', 'sumatera', 'bantuan'],
-                scene: 'medical'
-            },
-            {
-                id: 'doc-h5-warga',
-                page: 'Proposal Hal. 5',
-                date: 'Desember 2025',
-                location: 'Masyarakat Penerima Manfaat Bencana',
-                title: 'Potret Warga & Lansia Penerima Bantuan',
-                desc: 'Rangkaian potret warga dan lansia penerima manfaat pendampingan kesehatan serta bantuan kemanusiaan di wilayah terdampak bencana.',
-                categories: ['kesehatan', 'sumatera', 'bantuan'],
-                scene: 'elders'
-            },
-            {
-                id: 'doc-h6-tegal',
-                page: 'Proposal Hal. 6',
-                date: 'Februari 2026',
-                location: 'Desa Padasari & Desa Padareka, Tegal, Jawa Tengah',
-                title: 'Tanggap Bencana Tanah Bergerak Tegal & Posko',
-                desc: 'Peninjauan kerusakan bangunan dan jalan akibat tanah bergerak, penyortiran obat/sembako di posko (Majelis Dzikir wa Rotibain “An-Nadzhoriyyah” / PT Bangun Jatra Indotama), dan bantuan warga.',
-                categories: ['tegal', 'kesehatan', 'bantuan', 'pendidikan'],
-                scene: 'disaster_tegal'
-            },
-            {
-                id: 'doc-h7-sumatera',
-                page: 'Proposal Hal. 7',
-                date: 'Desember 2025',
-                location: 'Sibolga & Desa Parsingkaman, Sumatera Utara',
-                title: 'Pemulihan Pascabencana Sibolga & Parsingkaman',
-                desc: 'Dokumentasi kondisi bangunan terdampak bencana, pertemuan dengan perwakilan setempat, dan interaksi hangat tim relawan bersama warga di Sibolga serta Desa Parsingkaman.',
-                categories: ['sumatera', 'bantuan'],
-                scene: 'disaster_sumatera'
-            },
-            {
-                id: 'doc-h8-tapanuli-baksos',
-                page: 'Proposal Hal. 8',
-                date: 'Desember 2025',
-                location: 'Tapanuli Utara & Tapanuli Selatan (8 Area)',
-                title: 'Bakti Sosial, Layanan Kesehatan Gratis & Sembako',
-                desc: 'Penyerahan paket sembako, telur, pakaian, dan obat-obatan serta pemeriksaan kesehatan bersama aparat desa, TNI/Polri, dan relawan di wilayah Tapanuli.',
-                categories: ['sumatera', 'kesehatan', 'bantuan'],
-                scene: 'baksos'
-            },
-            {
-                id: 'doc-h8-tapanuli-kelas',
-                page: 'Proposal Hal. 8',
-                date: 'Desember 2025',
-                location: 'Adiankoting, Mardame, Lobupining, Pengkolan, Marsada & Purbatua',
-                title: 'Pendidikan 2 Hari Anak Putus Sekolah di 8 Area',
-                desc: 'Kegiatan kelas belajar bersama anak-anak di balai/ruang pertemuan desa selama 2 hari di masing-masing wilayah yang belum terjamah bantuan pemerintah.',
-                categories: ['pendidikan', 'sumatera'],
-                scene: 'classroom'
-            }
-        ];
+        // 6. Galeri 7 Video (video-1 s.d. video-7) & 73 Foto (gambar/foto-1.jpg s.d. gambar/foto-73.jpg)
+        const TOTAL_VIDEOS = 7;
+        const TOTAL_PHOTOS = 73;
+        const PHOTOS_PER_PAGE = 25;
 
-        function drawGalleryScene(canvas, sceneType, isLarge = false) {
-            const ctx = canvas.getContext('2d');
-            const w = canvas.width;
-            const h = canvas.height;
-            ctx.clearRect(0, 0, w, h);
-
-            // Latar gradien sesuai tema adegan
-            const grad = ctx.createLinearGradient(0, 0, w, h);
-            if (sceneType === 'medical' || sceneType === 'baksos') {
-                grad.addColorStop(0, '#0D2B3E');
-                grad.addColorStop(1, '#0F6D9E');
-            } else if (sceneType === 'learning' || sceneType === 'classroom') {
-                grad.addColorStop(0, '#0F6D9E');
-                grad.addColorStop(1, '#059669');
-            } else if (sceneType === 'disaster_tegal') {
-                grad.addColorStop(0, '#153E57');
-                grad.addColorStop(1, '#D14528');
-            } else {
-                grad.addColorStop(0, '#0D2B3E');
-                grad.addColorStop(1, '#1F5677');
-            }
-            ctx.fillStyle = grad;
-            ctx.fillRect(0, 0, w, h);
-
-            // Dekorasi lembut
-            ctx.fillStyle = 'rgba(255,255,255,0.06)';
-            ctx.beginPath();
-            ctx.arc(w * 0.82, h * 0.22, h * 0.35, 0, Math.PI * 2);
-            ctx.fill();
-
-            // Ilustrasi figur & elemen simbolik
-            const baseY = h * 0.74;
-            const scale = isLarge ? 1.35 : 1;
-
-            // Tanah / lantai
-            ctx.fillStyle = 'rgba(255,255,255,0.12)';
-            ctx.fillRect(0, baseY, w, h - baseY);
-
-            // Gambar 3 figur ramah & elemen kegiatan
-            const positions = [w * 0.3, w * 0.5, w * 0.7];
-            const accents = ['#FBBF24', '#F17A60', '#34D399'];
-
-            positions.forEach((px, idx) => {
-                // Kepala
-                ctx.fillStyle = '#FDE68A';
-                ctx.beginPath();
-                ctx.arc(px, baseY - 38 * scale, 11 * scale, 0, Math.PI * 2);
-                ctx.fill();
-
-                // Bahu / baju
-                ctx.fillStyle = accents[idx];
-                ctx.beginPath();
-                ctx.roundRect(px - 15 * scale, baseY - 24 * scale, 30 * scale, 24 * scale, 8 * scale);
-                ctx.fill();
-            });
-
-            // Badge kecil di pojok atas canvas
-            ctx.fillStyle = 'rgba(7, 25, 37, 0.65)';
-            ctx.beginPath();
-            ctx.roundRect(14, 14, isLarge ? 190 : 145, 26, 13);
-            ctx.fill();
-            ctx.fillStyle = '#FBBF24';
-            ctx.font = `bold ${isLarge ? 12 : 10}px "Plus Jakarta Sans", sans-serif`;
-            ctx.fillText('DOKUMENTASI PROPOSAL', 24, 31);
-        }
-
-        function renderGallery(category = 'all') {
-            const grid = document.getElementById('gallery-grid');
-            const filtered = category === 'all'
-                ? galleryItems
-                : galleryItems.filter(item => item.categories.includes(category));
-
-            grid.innerHTML = filtered.map(item => `
-                <article onclick="openLightbox('${item.id}')" class="gallery-card bg-ivory rounded-2xl overflow-hidden border border-slate-200/90 shadow-card cursor-pointer flex flex-col justify-between group">
-                    <div>
-                        <div class="relative overflow-hidden bg-midnight-900">
-                            <canvas id="canvas-${item.id}" width="400" height="230" class="w-full h-44 object-cover block group-hover:scale-105 transition-transform duration-300"></canvas>
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-white/95 text-ocean-700 text-[10px] font-extrabold shadow">
-                                ${item.page}
-                            </span>
-                            <span class="absolute bottom-2.5 right-2.5 px-2.5 py-0.5 rounded-full bg-midnight-950/75 text-white text-[10px] font-bold">
-                                Klik Perbesar
-                            </span>
+        function renderVideos() {
+            const videoGrid = document.getElementById('video-grid');
+            let html = '';
+            for (let i = 1; i <= TOTAL_VIDEOS; i++) {
+                const fileName = `video-${i}.mp4`;
+                html += `
+                    <article class="gallery-card bg-white rounded-xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
+                        <div class="bg-bottle-950">
+                            <video controls preload="metadata" class="w-full h-44 object-cover block">
+                                <source src="${fileName}" type="video/mp4">
+                            </video>
                         </div>
-                        <div class="p-4 space-y-2">
-                            <div class="flex items-center justify-between gap-2 text-[11px] font-bold text-ocean-700">
-                                <span class="truncate">${item.location}</span>
-                                <span class="text-slate-400 shrink-0">${item.date}</span>
+                        <div class="p-4 flex items-center justify-between gap-2">
+                            <div>
+                                <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
+                                <p class="text-xs font-mono text-bottle-700">${fileName}</p>
                             </div>
-                            <h3 class="font-serif text-base font-bold text-midnight-900 leading-snug group-hover:text-ocean-600 transition-colors">
-                                ${item.title}
-                            </h3>
-                            <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">
-                                ${item.desc}
-                            </p>
+                            <span class="px-2.5 py-1 rounded-full bg-bottle-50 border border-bottle-100 text-[11px] font-semibold text-bottle-800">
+                                video-${i}
+                            </span>
                         </div>
-                    </div>
-                    <div class="px-4 py-2.5 bg-white border-t border-slate-200/70 flex items-center justify-between text-[11px] font-bold text-coral-600">
-                        <span>Lihat Detail Dokumentasi</span>
-                        <span>↗</span>
-                    </div>
-                </article>
-            `).join('');
-
-            filtered.forEach(item => {
-                const c = document.getElementById('canvas-' + item.id);
-                if (c) drawGalleryScene(c, item.scene, false);
-            });
+                    </article>
+                `;
+            }
+            videoGrid.innerHTML = html;
         }
 
-        function filterGallery(category, btn) {
-            document.querySelectorAll('.gallery-filter-btn').forEach(b => {
-                b.classList.remove('bg-midnight-900', 'text-white', 'shadow-sm');
-                b.classList.add('bg-ivory', 'text-slate-700', 'border', 'border-slate-200');
+        function renderPhotos(page = 1) {
+            const photoGrid = document.getElementById('photo-grid');
+            const start = (page - 1) * PHOTOS_PER_PAGE + 1;
+            const end = Math.min(page * PHOTOS_PER_PAGE, TOTAL_PHOTOS);
+            let html = '';
+
+            for (let i = start; i <= end; i++) {
+                const filePath = `gambar/foto-${i}.jpg`;
+                html += `
+                    <article onclick="openPhotoLightbox(${i})" class="gallery-card bg-white rounded-xl overflow-hidden border border-bottle-100 shadow-card cursor-pointer group">
+                        <div class="aspect-[4/3] bg-bottle-50 overflow-hidden">
+                            <img src="${filePath}" alt="Foto ${i} Dokumentasi Solenne Genta Indonesia" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200">
+                        </div>
+                        <div class="px-3 py-2.5 flex items-center justify-between gap-1 border-t border-bottle-100">
+                            <span class="text-xs font-bold text-bottle-900">foto-${i}</span>
+                            <span class="text-[11px] font-mono text-bottle-700 truncate">${filePath}</span>
+                        </div>
+                    </article>
+                `;
+            }
+            photoGrid.innerHTML = html;
+        }
+
+        function setPhotoPage(page, btn) {
+            document.querySelectorAll('.photo-page-btn').forEach(b => {
+                b.className = 'photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-50';
             });
-            btn.classList.remove('bg-ivory', 'text-slate-700', 'border', 'border-slate-200');
-            btn.classList.add('bg-midnight-900', 'text-white', 'shadow-sm');
-            renderGallery(category);
+            btn.className = 'photo-page-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-bottle-700 text-white';
+            renderPhotos(page);
         }
 
         let galleryVisible = true;
@@ -1741,7 +1417,7 @@
             const btn = document.getElementById('toggle-gallery-btn');
             galleryVisible = !galleryVisible;
             wrapper.classList.toggle('hidden', !galleryVisible);
-            btn.textContent = galleryVisible ? 'Sembunyikan Galeri' : 'Buka Galeri Proposal';
+            btn.textContent = galleryVisible ? 'Sembunyikan Galeri' : 'Buka Galeri Foto & Video';
         }
 
         function openGalleryAndScroll() {
@@ -1755,20 +1431,14 @@
             document.getElementById('galeri-dokumentasi').scrollIntoView({ behavior: 'smooth' });
         }
 
-        function openLightbox(id) {
-            const item = galleryItems.find(x => x.id === id);
-            if (!item) return;
+        function openPhotoLightbox(index) {
+            const filePath = `gambar/foto-${index}.jpg`;
             const lightbox = document.getElementById('gallery-lightbox');
-            const wrap = document.getElementById('lightbox-canvas-wrap');
-            wrap.innerHTML = '<canvas id="lightbox-canvas" width="680" height="320" class="w-full max-h-72 rounded-2xl"></canvas>';
-            drawGalleryScene(document.getElementById('lightbox-canvas'), item.scene, true);
-
-            document.getElementById('lightbox-page').textContent = item.page;
-            document.getElementById('lightbox-date').textContent = item.date;
-            document.getElementById('lightbox-title').textContent = item.title;
-            document.getElementById('lightbox-location').textContent = 'Lokasi: ' + item.location;
-            document.getElementById('lightbox-desc').textContent = item.desc;
-
+            const img = document.getElementById('lightbox-img');
+            img.src = filePath;
+            img.alt = `Foto ${index} Dokumentasi Solenne Genta Indonesia`;
+            document.getElementById('lightbox-title').textContent = `Dokumentasi Foto ${index}`;
+            document.getElementById('lightbox-path').textContent = filePath;
             lightbox.classList.remove('hidden');
             lightbox.classList.add('flex');
         }
@@ -1783,24 +1453,22 @@
             if (e.target.id === 'gallery-lightbox') closeLightbox();
         });
 
-        // Render awal galeri
-        renderGallery('all');
+        renderVideos();
+        renderPhotos(1);
 
-        // 8. Filter Rekam Jejak & Roadmap
+        // 7. Filter Rekam Jejak & Roadmap
         function filterTimeline(phase, btn) {
             document.querySelectorAll('.timeline-btn').forEach(b => {
-                b.classList.remove('bg-midnight-900', 'text-white', 'shadow-md');
-                b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                b.className = 'timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-50 text-bottle-900 border border-bottle-100 hover:bg-bottle-100';
             });
-            btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
-            btn.classList.add('bg-midnight-900', 'text-white', 'shadow-md');
+            btn.className = 'timeline-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bottle-700 text-white';
 
             document.querySelectorAll('.timeline-card').forEach(card => {
                 card.classList.toggle('hidden', phase !== 'all' && card.dataset.phase !== phase);
             });
         }
 
-        // 9. Simulator Kolaborasi CSR & Salin Ringkasan
+        // 8. Simulator Kolaborasi CSR & Salin Ringkasan
         const csrForm = document.getElementById('csr-form');
         const companyInput = document.getElementById('companyName');
         const picInput = document.getElementById('picName');
