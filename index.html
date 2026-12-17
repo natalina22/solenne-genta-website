@@ -3,38 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solenne Genta Indonesia Foundation — Gerakan Seribu Cinta</title>
-    <meta name="description" content="Website Resmi Yayasan Solenne Genta Indonesia (Living by Grace Community) — Education, Wellness, Legal Provider. Rekam jejak tanggap bencana, UN SDGs 3, 4 & 16, galeri dokumentasi, kolaborasi CSR, rekening resmi, dan SK Pengesahan.">
+    <title>Solenne Genta Indonesia Foundation — Pendidikan, Kesehatan &amp; Pendampingan Hukum</title>
+    <meta name="description" content="Yayasan Solenne Genta Indonesia (Living by Grace Community &amp; Gerakan Seribu Cinta): tiga pilar Pendidikan, Kesehatan, serta Moralitas &amp; Pendampingan Hukum, selaras UN SDGs 3, 4 &amp; 16.">
 
-    <!-- Google Fonts: Merriweather formal + Plus Jakarta Sans bersih -->
+    <!-- Tipografi Formal: Playfair Display & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS CDN & Palet Hijau Botol + Putih -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
                     colors: {
                         bottle: {
-                            950: '#071E16',
-                            900: '#0C2E22',
-                            800: '#123F2F',
+                            50: '#F3F8F5',
+                            100: '#DCEBE2',
+                            600: '#1F6A50',
                             700: '#18523E',
-                            600: '#1F664E',
-                            100: '#DCF0E8',
-                            50:  '#F2F8F5',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-                        serif: ['"Merriweather"', 'Georgia', 'serif'],
+                            800: '#123F30',
+                            900: '#0D2E23',
+                            950: '#071B14',
+                        },
                     },
                     boxShadow: {
-                        'editorial': '0 12px 32px -12px rgba(12, 46, 34, 0.12)',
-                        'card': '0 6px 20px -6px rgba(12, 46, 34, 0.08)',
+                        editorial: '0 14px 34px -10px rgba(13, 46, 35, 0.14)',
+                        card: '0 6px 20px -6px rgba(13, 46, 35, 0.08)',
                     }
                 }
             }
@@ -42,38 +42,44 @@
     </script>
 
     <style>
+        body {
+            background-color: #FFFFFF;
+            color: #0D2E23;
+            overflow-x: clip;
+        }
+
+        [id] {
+            scroll-margin-top: 88px;
+        }
+
+        .pillar-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .pillar-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px -12px rgba(13, 46, 35, 0.16);
+            border-color: #18523E;
+        }
+
         .reveal-item {
             opacity: 0;
             transform: translateY(16px);
-            transition: opacity 0.45s ease, transform 0.45s ease;
+            transition: opacity 0.6s ease, transform 0.6s ease;
         }
         .reveal-item.is-visible {
             opacity: 1;
             transform: translateY(0);
         }
-        .gallery-card {
-            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-        }
-        .gallery-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 26px -10px rgba(12, 46, 34, 0.14);
-        }
 
-        /* ====== 3-Foto Center-Focus Carousel ====== */
         .photo-carousel-stage {
             position: relative;
+            height: 410px;
             width: 100%;
-            height: 360px;
             overflow: hidden;
         }
-        @media (min-width: 640px) {
+        @media (max-width: 767px) {
             .photo-carousel-stage {
-                height: 410px;
-            }
-        }
-        @media (min-width: 1024px) {
-            .photo-carousel-stage {
-                height: 450px;
+                height: 330px;
             }
         }
 
@@ -81,123 +87,146 @@
             position: absolute;
             top: 50%;
             left: 50%;
-            width: 68%;
-            max-width: 440px;
+            transform: translate(-50%, -50%) scale(0.76);
+            width: 58%;
+            max-width: 540px;
             border-radius: 1rem;
             overflow: hidden;
-            background: #ffffff;
-            border: 2px solid #DCF0E8;
-            box-shadow: 0 16px 38px -14px rgba(12, 46, 34, 0.28);
+            background: #FFFFFF;
+            border: 1px solid #DCEBE2;
+            box-shadow: 0 10px 24px -8px rgba(13, 46, 35, 0.14);
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1;
+            transition:
+                transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.45s ease,
+                box-shadow 0.45s ease,
+                border-color 0.45s ease;
             cursor: pointer;
-            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-                        opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-                        border-color 0.3s ease,
-                        box-shadow 0.3s ease;
-            will-change: transform, opacity;
-            user-select: none;
-        }
-        @media (min-width: 768px) {
-            .carousel-slide {
-                width: 42%;
-            }
         }
 
         .carousel-slide-media {
-            height: 245px;
-            background: #F2F8F5;
+            width: 100%;
+            height: 270px;
+            background: #071B14;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 8px;
+            overflow: hidden;
         }
-        @media (min-width: 640px) {
+        @media (max-width: 767px) {
             .carousel-slide-media {
-                height: 295px;
+                height: 205px;
             }
         }
-        @media (min-width: 1024px) {
-            .carousel-slide-media {
-                height: 335px;
-            }
-        }
+
         .carousel-slide-media img {
             width: 100%;
             height: 100%;
-            object-fit: contain;
-            border-radius: 0.5rem;
+            object-fit: cover;
+            display: block;
         }
 
         .carousel-slide.is-center {
-            transform: translate(-50%, -50%) scale(1.05);
+            transform: translate(-50%, -50%) scale(1);
+            width: 62%;
+            max-width: 580px;
             opacity: 1;
+            pointer-events: auto;
             z-index: 30;
             border-color: #18523E;
-            box-shadow: 0 22px 46px -12px rgba(7, 30, 22, 0.36);
-        }
-        .carousel-slide.is-center:hover {
-            transform: translate(-50%, -50%) scale(1.08);
+            box-shadow: 0 22px 44px -12px rgba(13, 46, 35, 0.25);
         }
 
         .carousel-slide.is-left {
-            transform: translate(-122%, -50%) scale(0.76);
-            opacity: 0.65;
+            transform: translate(-122%, -50%) scale(0.8);
+            width: 44%;
+            max-width: 380px;
+            opacity: 0.72;
+            pointer-events: auto;
             z-index: 20;
-            filter: brightness(0.93);
         }
+        .carousel-slide.is-left:hover {
+            opacity: 0.92;
+        }
+
         .carousel-slide.is-right {
-            transform: translate(22%, -50%) scale(0.76);
-            opacity: 0.65;
+            transform: translate(22%, -50%) scale(0.8);
+            width: 44%;
+            max-width: 380px;
+            opacity: 0.72;
+            pointer-events: auto;
             z-index: 20;
-            filter: brightness(0.93);
         }
-        .carousel-slide.is-left:hover,
         .carousel-slide.is-right:hover {
-            opacity: 0.88;
+            opacity: 0.92;
         }
 
         .carousel-slide.is-exit-left {
-            transform: translate(-190%, -50%) scale(0.58);
+            transform: translate(-185%, -50%) scale(0.62);
             opacity: 0;
             z-index: 10;
-            pointer-events: none;
         }
+
         .carousel-slide.is-enter-right {
-            transform: translate(90%, -50%) scale(0.58);
+            transform: translate(85%, -50%) scale(0.62);
             opacity: 0;
             z-index: 10;
-            pointer-events: none;
         }
+
         .carousel-slide.is-hidden {
-            transform: translate(120%, -50%) scale(0.5);
+            transform: translate(-50%, -50%) scale(0.65);
             opacity: 0;
             z-index: 1;
-            pointer-events: none;
+        }
+
+        @media (max-width: 767px) {
+            .carousel-slide.is-center {
+                width: 84%;
+                max-width: 100%;
+            }
+            .carousel-slide.is-left {
+                transform: translate(-108%, -50%) scale(0.76);
+                width: 52%;
+                opacity: 0.45;
+            }
+            .carousel-slide.is-right {
+                transform: translate(8%, -50%) scale(0.76);
+                width: 52%;
+                opacity: 0.45;
+            }
         }
     </style>
 </head>
-<body class="bg-white text-bottle-950 font-sans antialiased selection:bg-bottle-700 selection:text-white overflow-x-hidden">
+<body class="font-sans antialiased bg-white text-bottle-950 selection:bg-bottle-700 selection:text-white">
 
-    <!-- ==================== 1. HEADER NAVIGASI STICKY ==================== -->
-    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-bottle-100">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between gap-2 sm:gap-4 h-16 sm:h-20">
+    <!-- ==================== 1. HEADER & NAVIGASI ==================== -->
+    <header id="top-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-bottle-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
                 <!-- Logo Ujung Kiri Atas -->
-                <a href="#beranda" data-logo-slot="header" class="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0 group py-1">
-                    <span class="inline-flex items-center justify-center px-2 py-1 rounded-lg bg-white border border-bottle-100 shrink-0">
-                        <img data-media-base="gambar/logo-ujung-kiri-atas" src="gambar/logo-ujung-kiri-atas.png" alt="Logo Solenne Genta Indonesia Foundation" class="w-10 h-10 sm:w-11 sm:h-11 object-contain shrink-0">
-                    </span>
-                    <div class="hidden xl:block leading-tight shrink-0">
-                        <span class="block font-serif font-bold text-xs text-bottle-900 whitespace-nowrap">
+                <a href="#beranda" class="flex items-center gap-3 shrink-0 group">
+                    <div class="w-11 h-11 rounded-xl bg-white border border-bottle-100 flex items-center justify-center overflow-hidden shrink-0" data-logo-slot="header">
+                        <img
+                            data-media-base="gambar/logo-ujung-kiri-atas"
+                            src="gambar/logo-ujung-kiri-atas.png"
+                            alt="Logo Solenne Genta Indonesia"
+                            class="w-full h-full object-contain p-1"
+                        >
+                    </div>
+                    <div class="leading-tight">
+                        <span class="font-serif text-sm sm:text-[15px] font-bold tracking-tight text-bottle-900 block">
                             Solenne Genta Indonesia
                         </span>
-                        <span class="block text-[10px] font-medium text-bottle-700 whitespace-nowrap">
-                            Gerakan Seribu Cinta • Jakarta Barat
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-bottle-700 block">
+                            Gerakan Seribu Cinta
                         </span>
                     </div>
                 </a>
 
-                <!-- Menu Navigasi Tengah -->
-                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center justify-center gap-1.5 xl:gap-2 px-2 py-1.5 rounded-full bg-bottle-50 border border-bottle-100 shrink-0">
+                <!-- Menu Navigasi Desktop -->
+                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-1 bg-bottle-50 p-1.5 rounded-full border border-bottle-100">
                     <a href="#tentang" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">Tentang Kami</a>
                     <a href="#pilar" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">3 Pilar</a>
                     <a href="#sdgs" class="nav-pill px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-semibold text-bottle-900 hover:bg-white hover:text-bottle-700 transition-colors whitespace-nowrap shrink-0">UN SDGs</a>
@@ -1557,8 +1586,8 @@
             for (let i = 1; i <= TOTAL_VIDEOS; i++) {
                 html += `
                     <article class="gallery-card bg-white rounded-2xl overflow-hidden border border-bottle-100 shadow-card flex flex-col justify-between">
-                        <div class="bg-bottle-950 flex items-center justify-center p-2 h-64">
-                            <video id="vid-el-${i}" controls playsinline preload="metadata" class="w-full h-full object-contain rounded-lg block"></video>
+                        <div class="bg-bottle-950 flex items-center justify-center p-3 min-h-[240px]">
+                            <video id="vid-el-${i}" controls playsinline preload="metadata" class="w-auto h-auto max-w-full max-h-[420px] object-contain rounded-lg block"></video>
                         </div>
                         <div class="p-4 flex items-center justify-between gap-2">
                             <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
