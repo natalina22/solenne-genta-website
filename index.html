@@ -132,10 +132,10 @@
             border: 2px solid #DCF0E8;
             box-shadow: 0 16px 38px -14px rgba(12, 46, 34, 0.28);
             cursor: pointer;
-            transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-                        opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-                        border-color 0.4s ease,
-                        box-shadow 0.4s ease;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                        opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.3s ease,
+                        box-shadow 0.3s ease;
             will-change: transform, opacity;
             user-select: none;
         }
@@ -151,7 +151,7 @@
             opacity: 1;
             z-index: 30;
             border-color: #18523E;
-            box-shadow: 0 22px 48px -12px rgba(7, 30, 22, 0.38);
+            box-shadow: 0 22px 46px -12px rgba(7, 30, 22, 0.36);
         }
         .carousel-slide.is-center:hover {
             transform: translate(-50%, -50%) scale(1.09);
@@ -160,20 +160,20 @@
         /* Posisi Kiri (Menyusut setelah dari tengah bergerak ke kiri) */
         .carousel-slide.is-left {
             transform: translate(-122%, -50%) scale(0.76);
-            opacity: 0.62;
+            opacity: 0.65;
             z-index: 20;
-            filter: brightness(0.92);
+            filter: brightness(0.93);
         }
         /* Posisi Kanan (Menyusut sebelum pindah ke tengah) */
         .carousel-slide.is-right {
             transform: translate(22%, -50%) scale(0.76);
-            opacity: 0.62;
+            opacity: 0.65;
             z-index: 20;
-            filter: brightness(0.92);
+            filter: brightness(0.93);
         }
         .carousel-slide.is-left:hover,
         .carousel-slide.is-right:hover {
-            opacity: 0.85;
+            opacity: 0.88;
         }
 
         /* Posisi Keluar Jauh ke Kiri */
@@ -742,9 +742,6 @@
                 <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-bottle-900 leading-tight text-center mx-auto">
                     Galeri Foto &amp; Video Dokumentasi
                 </h2>
-                <p class="text-bottle-950/80 mt-3 text-sm sm:text-base text-center">
-                    Dokumentasi kegiatan lapangan, pendidikan tambahan, layanan kesehatan, dan tanggap bencana. Klik foto untuk memperbesar.
-                </p>
                 <div class="w-16 h-1 bg-bottle-700 rounded-full mx-auto mt-5"></div>
             </div>
 
@@ -755,7 +752,7 @@
             </div>
 
             <div id="gallery-content-wrapper" class="space-y-14">
-                <!-- Bagian 3 Video (gambar/vid-1 s.d. vid-3) dengan Kontrol Suara -->
+                <!-- Bagian 3 Video (gambar/vid-1 s.d. vid-3) -->
                 <div>
                     <div class="flex items-center justify-between border-b border-bottle-100 pb-3 mb-6">
                         <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Video</h3>
@@ -764,21 +761,13 @@
                     <div id="video-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
                 </div>
 
-                <!-- Bagian 12 Foto (gambar/pic-1 s.d. pic-12) dengan Animasi Carousel 3 Foto -->
+                <!-- Bagian 12 Foto (gambar/pic-1 s.d. pic-12) -->
                 <div>
-                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-bottle-100 pb-3 mb-6">
-                        <div>
-                            <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Foto</h3>
-                            <p class="text-xs text-bottle-700 mt-0.5">Bergerak otomatis ke kiri • Klik foto untuk melihat ukuran besar</p>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <button id="carousel-pause-btn" type="button" onclick="toggleCarouselAutoplay()" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-100 transition-colors">
-                                Jeda Animasi
-                            </button>
-                            <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-bottle-700 text-white">
-                                <span id="carousel-current-num">1</span> / 12
-                            </span>
-                        </div>
+                    <div class="flex items-center justify-between gap-3 border-b border-bottle-100 pb-3 mb-6">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-bottle-900">Dokumentasi Foto</h3>
+                        <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-bottle-700 text-white">
+                            <span id="carousel-current-num">1</span> / 12
+                        </span>
                     </div>
 
                     <!-- Stage Carousel 3 Foto -->
@@ -1264,7 +1253,7 @@
                     </div>
                 </div>
 
-                <!-- Susunan Organ Yayasan -->
+                <!-- Susunan Pengurus Yayasan (Ketua & Sekretaris) -->
                 <div class="lg:col-span-6 bg-white border border-bottle-100 rounded-2xl p-8 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center gap-3.5 mb-6">
@@ -1275,19 +1264,11 @@
                             </div>
                             <div>
                                 <span class="text-xs font-bold uppercase tracking-wider text-bottle-700">Lampiran SK Pengesahan</span>
-                                <h3 class="font-serif text-lg font-bold text-bottle-900">Pendiri &amp; Susunan Organ Yayasan</h3>
+                                <h3 class="font-serif text-lg font-bold text-bottle-900">Susunan Pengurus Yayasan</h3>
                             </div>
                         </div>
 
                         <div class="space-y-3">
-                            <div class="p-4 rounded-xl bg-bottle-900 text-white flex items-center justify-between gap-3">
-                                <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-100">Pendiri &amp; Organ Pembina</span>
-                                    <p class="font-serif text-base font-bold mt-0.5">Victoria Regine Liando</p>
-                                </div>
-                                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-semibold shrink-0">Ketua Pembina</span>
-                            </div>
-
                             <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
                                 <div>
                                     <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengurus</span>
@@ -1302,22 +1283,6 @@
                                     <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Andreas Kurniawan</p>
                                 </div>
                                 <span class="px-3 py-1 rounded-full bg-white border border-bottle-100 text-bottle-900 text-xs font-semibold shrink-0">Sekretaris</span>
-                            </div>
-
-                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
-                                <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengurus</span>
-                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Jelita Damai Sofia Lorenza Sihite</p>
-                                </div>
-                                <span class="px-3 py-1 rounded-full bg-white border border-bottle-100 text-bottle-900 text-xs font-semibold shrink-0">Bendahara</span>
-                            </div>
-
-                            <div class="p-4 rounded-xl bg-bottle-50 border border-bottle-100 flex items-center justify-between gap-3">
-                                <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-bottle-700">Organ Pengawas</span>
-                                    <p class="font-bold text-bottle-900 text-sm sm:text-base mt-0.5">Yosua Reinaldo Budihardjo</p>
-                                </div>
-                                <span class="px-3 py-1 rounded-full bg-bottle-800 text-white text-xs font-semibold shrink-0">Ketua Pengawas</span>
                             </div>
                         </div>
                     </div>
@@ -1410,15 +1375,15 @@
 
         function attachAutoVideoExt(videoEl, basePath) {
             let idx = 0;
-            function tryExt() {
+            function tryNextSource() {
                 if (idx >= VIDEO_EXTS.length) return;
                 const ext = VIDEO_EXTS[idx];
                 idx += 1;
                 videoEl.src = `${basePath}.${ext}`;
                 videoEl.load();
             }
-            videoEl.addEventListener('error', tryExt);
-            tryExt();
+            videoEl.addEventListener('error', tryNextSource);
+            tryNextSource();
         }
 
         function initStaticImages() {
@@ -1479,7 +1444,7 @@
             const counters = document.querySelectorAll('.stat-counter');
             counters.forEach(counter => {
                 const target = parseInt(counter.getAttribute('data-target'), 10);
-                const duration = 1000;
+                const duration = 900;
                 const start = performance.now();
 
                 function tick(now) {
@@ -1619,15 +1584,12 @@
                             <video id="vid-el-${i}" controls playsinline preload="metadata" class="w-full h-56 object-cover block"></video>
                         </div>
                         <div class="p-4 flex items-center justify-between gap-2">
-                            <div>
-                                <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
-                                <span class="text-[11px] text-bottle-700">gambar/vid-${i}</span>
-                            </div>
+                            <h4 class="font-serif text-sm font-bold text-bottle-900">Video ${i}</h4>
                             <button
                                 type="button"
                                 id="mute-btn-${i}"
                                 onclick="toggleVideoSound(${i})"
-                                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-[11px] font-semibold transition-colors"
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-[11px] font-semibold transition-colors"
                             >
                                 <svg id="sound-icon-${i}" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
@@ -1665,20 +1627,19 @@
             if (!vEl || !btn || !label || !icon) return;
 
             if (vEl.muted) {
-                btn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-bottle-50 hover:bg-bottle-100 text-bottle-900 border border-bottle-100 text-[11px] font-semibold transition-colors';
+                btn.className = 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-bottle-50 hover:bg-bottle-100 text-bottle-900 border border-bottle-100 text-[11px] font-semibold transition-colors';
                 label.textContent = 'Nyalakan Suara';
                 icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" /><path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />';
             } else {
-                btn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-[11px] font-semibold transition-colors';
+                btn.className = 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-bottle-700 hover:bg-bottle-800 text-white text-[11px] font-semibold transition-colors';
                 label.textContent = 'Matikan Suara';
                 icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />';
             }
         }
 
         // 3-Photo Center-Focus Carousel Logic
-        let currentSlide = 0; // 0 .. TOTAL_PHOTOS - 1
+        let currentSlide = 0;
         let carouselTimer = null;
-        let isAutoplayOn = true;
         let isHoverPaused = false;
         let activeLightboxIndex = 1;
 
@@ -1697,7 +1658,6 @@
                         </div>
                         <div class="px-3.5 py-2.5 bg-white border-t border-bottle-100 flex items-center justify-between gap-2">
                             <span class="text-xs font-bold text-bottle-900">Foto ${picNum}</span>
-                            <span class="text-[11px] font-semibold text-bottle-700">Klik untuk Perbesar</span>
                         </div>
                     </div>
                 `;
@@ -1707,7 +1667,7 @@
                         id="cdot-${i}"
                         onclick="goToCarouselSlide(${i})"
                         aria-label="Ke Foto ${picNum}"
-                        class="h-2 rounded-full transition-all duration-300 ${i === 0 ? 'w-6 bg-bottle-700' : 'w-2 bg-bottle-100 hover:bg-bottle-600/50'}"
+                        class="h-2 rounded-full transition-all duration-200 ${i === 0 ? 'w-6 bg-bottle-700' : 'w-2 bg-bottle-100 hover:bg-bottle-600/50'}"
                     ></button>
                 `;
             }
@@ -1751,7 +1711,7 @@
 
                 const dot = document.getElementById(`cdot-${i}`);
                 if (dot) {
-                    dot.className = `h-2 rounded-full transition-all duration-300 ${i === currentSlide ? 'w-6 bg-bottle-700' : 'w-2 bg-bottle-100 hover:bg-bottle-600/50'}`;
+                    dot.className = `h-2 rounded-full transition-all duration-200 ${i === currentSlide ? 'w-6 bg-bottle-700' : 'w-2 bg-bottle-100 hover:bg-bottle-600/50'}`;
                 }
             }
 
@@ -1786,25 +1746,14 @@
         function startCarouselAutoplay() {
             if (carouselTimer) clearInterval(carouselTimer);
             carouselTimer = setInterval(() => {
-                if (isAutoplayOn && !isHoverPaused) {
+                if (!isHoverPaused) {
                     nextCarouselSlide();
                 }
-            }, 3500);
+            }, 1800);
         }
 
         function pauseCarouselHover(paused) {
             isHoverPaused = paused;
-        }
-
-        function toggleCarouselAutoplay() {
-            isAutoplayOn = !isAutoplayOn;
-            const btn = document.getElementById('carousel-pause-btn');
-            if (btn) {
-                btn.textContent = isAutoplayOn ? 'Jeda Animasi' : 'Lanjutkan Animasi';
-                btn.className = isAutoplayOn
-                    ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-bottle-900 border border-bottle-100 hover:bg-bottle-100 transition-colors'
-                    : 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-bottle-900 text-white hover:bg-bottle-950 transition-colors';
-            }
         }
 
         // Toggle visibility galeri
@@ -1837,7 +1786,7 @@
             img.alt = `Foto ${index} Dokumentasi Solenne Genta Indonesia`;
             attachAutoImageExt(img, `gambar/pic-${index}`);
             document.getElementById('lightbox-title').textContent = `Dokumentasi Foto ${index}`;
-            document.getElementById('lightbox-sub').textContent = `${index} dari ${TOTAL_PHOTOS} foto (gambar/pic-${index})`;
+            document.getElementById('lightbox-sub').textContent = `${index} dari ${TOTAL_PHOTOS}`;
             lightbox.classList.remove('hidden');
             lightbox.classList.add('flex');
         }
